@@ -1,0 +1,4301 @@
+{
+ "asOf": "2026-12-07",
+ "initiatives": [
+  {
+   "id": "AI-001",
+   "region": "India",
+   "team": "India Safe Water",
+   "title": "Chlorine tablet supply planning and reorder alerts",
+   "stage": "Idea",
+   "description": "Learn each site's tablet consumption, flag overdue refills, set safety stock and alert the team and vendor at reorder levels.",
+   "family": "Chlorine supply chain",
+   "scoping": "Scoped a lot",
+   "country": "India",
+   "programType": "Program",
+   "sources": [
+    "S08",
+    "S09",
+    "S13",
+    "S25",
+    "S26",
+    "S28",
+    "S32",
+    "S39"
+   ],
+   "aiType": "Automated Comms/Alerts"
+  },
+  {
+   "id": "AI-002",
+   "region": "India",
+   "team": "India Safe Water",
+   "title": "Automated installation checks from contractor photos",
+   "stage": "Idea",
+   "description": "Vision model triages installation photos into pass, fail or escalate, so TPIA reviews only unclear cases.",
+   "family": "Device O&M",
+   "scoping": "Scoped a lot",
+   "country": "India",
+   "programType": "Program",
+   "sources": [
+    "S13",
+    "S25",
+    "S26",
+    "S28",
+    "S32",
+    "S48"
+   ],
+   "aiType": "Workflow/Process Automation"
+  },
+  {
+   "id": "AI-003",
+   "region": "India",
+   "team": "India Safe Water",
+   "title": "Predictive maintenance for chlorination devices",
+   "stage": "Idea",
+   "description": "Predict device failure and corrosion from weather, infrastructure, breakage history and operator photos to plan repairs.",
+   "family": "Device O&M",
+   "scoping": "Scoped a lot",
+   "country": "India",
+   "programType": "Program",
+   "sources": [
+    "S08",
+    "S09",
+    "S13",
+    "S25",
+    "S26",
+    "S28",
+    "S30",
+    "S32",
+    "S39",
+    "S48"
+   ],
+   "aiType": "Document Drafting"
+  },
+  {
+   "id": "AI-004",
+   "region": "India",
+   "team": "India Safe Water",
+   "title": "Pump-operator support and tracking app",
+   "stage": "Idea",
+   "description": "App or Q&A line where pump operators log refills, get maintenance reminders and troubleshoot dosing problems.",
+   "family": "Device O&M",
+   "scoping": "Scoped a little",
+   "country": "India",
+   "programType": "Program",
+   "sources": [
+    "S01",
+    "S08",
+    "S09",
+    "S40"
+   ],
+   "aiType": "Chatbot/Q&A"
+  },
+  {
+   "id": "AI-005",
+   "region": "India",
+   "team": "India Safe Water",
+   "title": "Vendor reporting support",
+   "stage": "Idea",
+   "description": "AI support for vendor O&M reporting on ISW devices; mechanism not yet defined.",
+   "family": "Device O&M",
+   "scoping": "Scoped a little",
+   "country": "India",
+   "programType": "Program",
+   "sources": [
+    "S18"
+   ],
+   "aiType": "Data QA/Analysis"
+  },
+  {
+   "id": "AI-006",
+   "region": "India",
+   "team": "India Safe Water",
+   "title": "Dosing protocol optimisation and chlorine demand prediction",
+   "stage": "Idea",
+   "description": "Model tablet depletion and chlorine demand per site from dose-check, water quality and weather data, to set site-specific dosing and predictive reminders.",
+   "family": "Dosing reminders and prediction",
+   "scoping": "Scoped a lot",
+   "country": "India",
+   "programType": "Program",
+   "sources": [
+    "S01",
+    "S08",
+    "S09",
+    "S11",
+    "S12",
+    "S13",
+    "S16",
+    "S18",
+    "S29",
+    "S39",
+    "S41",
+    "S45"
+   ],
+   "aiType": "Automated Comms/Alerts"
+  },
+  {
+   "id": "AI-007",
+   "region": "India",
+   "team": "India Safe Water",
+   "title": "IVR dosing reminders for pump operators",
+   "stage": "Piloting",
+   "description": "Pump operators get IVR voice reminders to refill chlorine tablets on time; escalation to engineers and gram panchayats comes later. ISW pod pilot on 30 sites.",
+   "family": "Dosing reminders and prediction",
+   "scoping": "Pod",
+   "country": "India",
+   "programType": "Program",
+   "sources": [
+    "S11",
+    "S12",
+    "S13",
+    "S16",
+    "S18",
+    "S19",
+    "S26",
+    "S29"
+   ],
+   "aiType": "Automated Comms/Alerts"
+  },
+  {
+   "id": "AI-008",
+   "region": "India",
+   "team": "India Safe Water",
+   "title": "Reinforcement learning for chlorine dosing (moonshot)",
+   "stage": "Idea",
+   "description": "Use dense sensor data and reinforcement learning to learn how chlorine behaves faster than 3-6 month academic study cycles.",
+   "family": "Dosing reminders and prediction",
+   "scoping": "Scoped a lot",
+   "country": "India",
+   "programType": "Program",
+   "sources": [
+    "S11",
+    "S16"
+   ],
+   "aiType": "Training/Enablement"
+  },
+  {
+   "id": "AI-009",
+   "region": "India",
+   "team": "India Safe Water",
+   "title": "Compliance and help chatbot for ISW field staff",
+   "stage": "Idea",
+   "description": "Copilot for FCs, DCs and SPCs: dosing reminders, device help, community engagement help, SOP guidance.",
+   "family": "Field staff copilots",
+   "scoping": "Scoped a lot",
+   "country": "India",
+   "programType": "Program",
+   "sources": [
+    "S25",
+    "S26",
+    "S30"
+   ],
+   "aiType": "Chatbot/Q&A"
+  },
+  {
+   "id": "AI-010",
+   "region": "India",
+   "team": "India Safe Water",
+   "title": "Escalation support bot for FCs",
+   "stage": "Idea",
+   "description": "FC describes a situation by voice; the bot says which actions are pre-authorised, which need sign-off, and drafts the request.",
+   "family": "Field staff copilots",
+   "scoping": "Scoped a lot",
+   "country": "India",
+   "programType": "Program",
+   "sources": [
+    "S25",
+    "S26",
+    "S34",
+    "S51"
+   ],
+   "aiType": "Chatbot/Q&A"
+  },
+  {
+   "id": "AI-011",
+   "region": "India",
+   "team": "India Safe Water",
+   "title": "FC visit route planner",
+   "stage": "Idea",
+   "description": "Month-long village visit calendar for FCs that respects visit frequency, travel time and working days.",
+   "family": "Field staff copilots",
+   "scoping": "Scoped a lot",
+   "country": "India",
+   "programType": "Program",
+   "sources": [
+    "S13",
+    "S25",
+    "S26",
+    "S32",
+    "S34"
+   ],
+   "aiType": "Data QA/Analysis"
+  },
+  {
+   "id": "AI-012",
+   "region": "India",
+   "team": "India Safe Water",
+   "title": "FRC and refill compliance flags from monitoring data",
+   "stage": "Idea",
+   "description": "Flag sites whose FRC readings fall below range or whose operators miss refills, from SurveyCTO and dose-check data. Built twice: an LMT compliance dashboard (98 sites) and email FRC alerts.",
+   "family": "Government decision support",
+   "scoping": "Scoped a lot",
+   "country": "India",
+   "programType": "Program",
+   "sources": [
+    "S08",
+    "S09",
+    "S17",
+    "S33",
+    "S34",
+    "S35",
+    "S39"
+   ],
+   "aiType": "Automated Comms/Alerts"
+  },
+  {
+   "id": "AI-013",
+   "region": "India",
+   "team": "India Safe Water",
+   "title": "GP-level IVR checks on device status",
+   "stage": "Idea",
+   "description": "Automated calls to gram panchayats check device status and feed reports with action indicators for PRI and RWSS officials.",
+   "family": "Government decision support",
+   "scoping": "Scoped a little",
+   "country": "India",
+   "programType": "Program",
+   "sources": [
+    "S01"
+   ],
+   "aiType": "Automated Comms/Alerts"
+  },
+  {
+   "id": "AI-014",
+   "region": "India",
+   "team": "India Safe Water",
+   "title": "ISW decision support dashboard for districts and blocks",
+   "stage": "Idea",
+   "description": "Role-based dashboard of FRC readings, refills and O&M data that flags failing devices, alerts engineering assistants and escalates unresolved cases.",
+   "family": "Government decision support",
+   "scoping": "Scoped a lot",
+   "country": "India",
+   "programType": "Program",
+   "sources": [
+    "S01",
+    "S08",
+    "S09",
+    "S12",
+    "S13",
+    "S18",
+    "S23",
+    "S29",
+    "S39"
+   ],
+   "aiType": "Chatbot/Q&A"
+  },
+  {
+   "id": "AI-015",
+   "region": "India",
+   "team": "India Safe Water",
+   "title": "Donor photo library with AI tagging",
+   "stage": "Idea",
+   "description": "Searchable, geolocated, AI-tagged photo library for donor stories and reporting.",
+   "family": "Programme knowledge tools",
+   "scoping": "Scoped a little",
+   "country": "India",
+   "programType": "Program",
+   "sources": [
+    "S08",
+    "S09"
+   ],
+   "aiType": "Document Drafting"
+  },
+  {
+   "id": "AI-016",
+   "region": "India",
+   "team": "India Safe Water",
+   "title": "Government letter drafting skill (AP)",
+   "stage": "Idea",
+   "description": "Skill drafts 12 types of formal AP government letters.",
+   "family": "Programme knowledge tools",
+   "scoping": "Scoped a little",
+   "country": "India",
+   "programType": "Program",
+   "sources": [
+    "S33"
+   ],
+   "aiType": "Document Drafting"
+  },
+  {
+   "id": "AI-017",
+   "region": "India",
+   "team": "India Safe Water",
+   "title": "IRIS inbox triage for AP ISW",
+   "stage": "Idea",
+   "description": "Triage 100+ emails a day and surface government correspondence and FRC reports.",
+   "family": "Programme knowledge tools",
+   "scoping": "Scoped a little",
+   "country": "India",
+   "programType": "Program",
+   "sources": [
+    "S33"
+   ],
+   "aiType": "Workflow/Process Automation"
+  },
+  {
+   "id": "AI-018",
+   "region": "India",
+   "team": "India Safe Water",
+   "title": "ISW tracker consolidation dashboard",
+   "stage": "Idea",
+   "description": "One dashboard over several tracker formats that surfaces exceptions and incomplete entries per staff member.",
+   "family": "Programme knowledge tools",
+   "scoping": "Scoped a little",
+   "country": "India",
+   "programType": "Program",
+   "sources": [
+    "S08",
+    "S09",
+    "S39"
+   ],
+   "aiType": "Dashboard/Data Viz"
+  },
+  {
+   "id": "AI-019",
+   "region": "India",
+   "team": "India Safe Water",
+   "title": "Unified ISW webpage with maps",
+   "stage": "Idea",
+   "description": "Unified ISW webpage with maps and a landing page.",
+   "family": "Programme knowledge tools",
+   "scoping": "Idea",
+   "country": "India",
+   "programType": "Program",
+   "sources": [
+    "S34"
+   ],
+   "aiType": "Dashboard/Data Viz"
+  },
+  {
+   "id": "AI-020",
+   "region": "India",
+   "team": "India Safe Water",
+   "title": "Early-warning system for village pushback",
+   "stage": "Idea",
+   "description": "Scorecard flags villages at risk of pushback before or after installation, with reasons, so community engagement staff go where they are needed.",
+   "family": "Pushback and adoption",
+   "scoping": "Scoped a lot",
+   "country": "India",
+   "programType": "Program",
+   "sources": [
+    "S01",
+    "S08",
+    "S09",
+    "S13",
+    "S16",
+    "S24",
+    "S25",
+    "S26",
+    "S28",
+    "S30",
+    "S32",
+    "S39",
+    "S48",
+    "S51"
+   ],
+   "aiType": "Dashboard/Data Viz"
+  },
+  {
+   "id": "AI-021",
+   "region": "India",
+   "team": "India Safe Water",
+   "title": "Generating hypotheses about pushback drivers",
+   "stage": "Idea",
+   "description": "Use the pushback tracker (120 variables, 60 sites) to find which variables predict pushback, then test them in the field.",
+   "family": "Pushback and adoption",
+   "scoping": "Scoped a lot",
+   "country": "India",
+   "programType": "Program",
+   "sources": [
+    "S25",
+    "S26",
+    "S28"
+   ],
+   "aiType": "Workflow/Process Automation"
+  },
+  {
+   "id": "AI-022",
+   "region": "India",
+   "team": "India Safe Water",
+   "title": "Predicting how chlorination service quality changes over time",
+   "stage": "Idea",
+   "description": "Model likely change in chlorination service quality from uptake and scale-up patterns of other rural programmes.",
+   "family": "Pushback and adoption",
+   "scoping": "Scoped a little",
+   "country": "India",
+   "programType": "Program",
+   "sources": [
+    "S01"
+   ],
+   "aiType": "Data QA/Analysis"
+  },
+  {
+   "id": "AI-023",
+   "region": "India",
+   "team": "India Safe Water",
+   "title": "Mapping chemical contamination belts",
+   "stage": "Idea",
+   "description": "AI-assisted modelling to map areas where chlorination alone is not suitable because of chemical contaminants.",
+   "family": "Site selection",
+   "scoping": "Scoped a little",
+   "country": "India",
+   "programType": "Program",
+   "sources": [
+    "S01"
+   ],
+   "aiType": "Dashboard/Data Viz"
+  },
+  {
+   "id": "AI-024",
+   "region": "India",
+   "team": "India Safe Water",
+   "title": "Predicting site adoption and impact for prioritisation",
+   "stage": "Idea",
+   "description": "Rank candidate sites by likely adoption and health impact per device, using demographic, water quality and disease-burden data, to produce an installation queue.",
+   "family": "Site selection",
+   "scoping": "Scoped a little",
+   "country": "India",
+   "programType": "Program",
+   "sources": [
+    "S08",
+    "S09",
+    "S28"
+   ],
+   "aiType": "Data QA/Analysis"
+  },
+  {
+   "id": "AI-025",
+   "region": "India",
+   "team": "India Safe Water",
+   "title": "Site shortlisting automation",
+   "stage": "Idea",
+   "description": "Automate the manual review of SurveyCTO variables, photos and videos used to categorise and shortlist installation sites (6 steps to 2).",
+   "family": "Site selection",
+   "scoping": "Scoped a lot",
+   "country": "India",
+   "programType": "Program",
+   "sources": [
+    "S08",
+    "S09",
+    "S12",
+    "S13",
+    "S18",
+    "S25",
+    "S26",
+    "S28",
+    "S29",
+    "S30",
+    "S40",
+    "S41",
+    "S48"
+   ],
+   "aiType": "Workflow/Process Automation"
+  },
+  {
+   "id": "AI-026",
+   "region": "India",
+   "team": "India Safe Water",
+   "title": "Technology-to-site matching",
+   "stage": "Idea",
+   "description": "Recommend the right chlorination device for each site from infrastructure data and junior engineer photos.",
+   "family": "Site selection",
+   "scoping": "Scoped a little",
+   "country": "India",
+   "programType": "Program",
+   "sources": [
+    "S08",
+    "S09",
+    "S16",
+    "S39"
+   ],
+   "aiType": "Data QA/Analysis"
+  },
+  {
+   "id": "AI-027",
+   "region": "India",
+   "team": "India Safe Water",
+   "title": "Personalised AI-assisted training for ISW staff",
+   "stage": "Idea",
+   "description": "Bite-sized AI-assisted training modules with pre and post tests to cut in-person training.",
+   "family": "Training",
+   "scoping": "Scoped a lot",
+   "country": "India",
+   "programType": "Program",
+   "sources": [
+    "S25",
+    "S26"
+   ],
+   "aiType": "Training/Enablement"
+  },
+  {
+   "id": "AI-028",
+   "region": "India",
+   "team": "India Safe Water",
+   "title": "Vendor training assessment generator",
+   "stage": "Idea",
+   "description": "Bilingual English and Telugu post-training MCQ assessments for vendors.",
+   "family": "Training",
+   "scoping": "Scoped a little",
+   "country": "India",
+   "programType": "Program",
+   "sources": [
+    "S33"
+   ],
+   "aiType": "Training/Enablement"
+  },
+  {
+   "id": "AI-029",
+   "region": "India",
+   "team": "India Safe Water",
+   "title": "Voice grievance triage and redressal for pump operators",
+   "stage": "Idea",
+   "description": "Voice notes from pump operators and households feed a case system; ML ranks grievances by urgency and routes them to panchayat, block, district or state.",
+   "family": "Voice field reporting",
+   "scoping": "Scoped a lot",
+   "country": "India",
+   "programType": "Program",
+   "sources": [
+    "S11",
+    "S14",
+    "S16",
+    "S26"
+   ],
+   "aiType": "Workflow/Process Automation"
+  },
+  {
+   "id": "AI-030",
+   "region": "India",
+   "team": "India Safe Water",
+   "title": "Voice-note field reporting for ISW field coordinators",
+   "stage": "Idea",
+   "description": "FCs record 2-3 minute local-language voice notes every two days; AI transcribes, translates and compiles a weekly report for district and state leads.",
+   "family": "Voice field reporting",
+   "scoping": "Scoped a lot",
+   "country": "India",
+   "programType": "Program",
+   "sources": [
+    "S08",
+    "S09",
+    "S11",
+    "S12",
+    "S13",
+    "S14",
+    "S16",
+    "S18",
+    "S24",
+    "S25",
+    "S26",
+    "S27",
+    "S28",
+    "S29",
+    "S30",
+    "S39",
+    "S49",
+    "S51"
+   ],
+   "aiType": "Data QA/Analysis"
+  },
+  {
+   "id": "AI-031",
+   "region": "India",
+   "team": "India Safe Water",
+   "title": "Image analysis of field test kit strips",
+   "stage": "Idea",
+   "description": "Read photos of FTK strips to verify that reported water test results are genuine.",
+   "family": "Water quality measurement",
+   "scoping": "Scoped a little",
+   "country": "India",
+   "programType": "Program",
+   "sources": [
+    "S01"
+   ],
+   "aiType": "Data QA/Analysis"
+  },
+  {
+   "id": "AI-032",
+   "region": "India",
+   "team": "India Safe Water",
+   "title": "Low-cost FRC measurement and sensors",
+   "stage": "Idea",
+   "description": "Cheap, reliable way to measure free residual chlorine at households; current sensors cost INR 50-100K against an INR 8K target.",
+   "family": "Water quality measurement",
+   "scoping": "Scoped a lot",
+   "country": "India",
+   "programType": "Program",
+   "sources": [
+    "S08",
+    "S09",
+    "S13",
+    "S26",
+    "S32",
+    "S39"
+   ],
+   "aiType": "Data QA/Analysis"
+  },
+  {
+   "id": "AI-033",
+   "region": "India",
+   "team": "India Safe Water",
+   "title": "Water quality index from sparse lab tests and sensors",
+   "stage": "Idea",
+   "description": "ML combines lab tests, FRC readings, device data and Jal Mitra data into a comparable water quality index per source.",
+   "family": "Water quality measurement",
+   "scoping": "Scoped a lot",
+   "country": "India",
+   "programType": "Program",
+   "sources": [
+    "S08",
+    "S09",
+    "S13",
+    "S25",
+    "S26",
+    "S28",
+    "S32",
+    "S39"
+   ],
+   "aiType": "Data QA/Analysis"
+  },
+  {
+   "id": "AI-034",
+   "region": "India",
+   "team": "Iron and Folic Acid India",
+   "title": "IFA PPM data pipeline automation",
+   "stage": "Idea",
+   "description": "Script pulls SurveyCTO data, runs cleaning and checks, and repopulates dashboards (40 hours of work cut to minutes).",
+   "family": "Data pipelines and reconciliation",
+   "scoping": "Scoped a little",
+   "country": "India",
+   "programType": "Program",
+   "sources": [
+    "S08",
+    "S09",
+    "S33",
+    "S35",
+    "S39"
+   ],
+   "aiType": "Dashboard/Data Viz"
+  },
+  {
+   "id": "AI-035",
+   "region": "India",
+   "team": "Iron and Folic Acid India",
+   "title": "IFA monitoring form redesign for data quality",
+   "stage": "Idea",
+   "description": "Redesign Google Forms with cascading dropdowns and validation to remove free-text errors.",
+   "family": "Data pipelines and reconciliation",
+   "scoping": "Scoped a little",
+   "country": "India",
+   "programType": "Program",
+   "sources": [
+    "S08",
+    "S09",
+    "S39"
+   ],
+   "aiType": "Data QA/Analysis"
+  },
+  {
+   "id": "AI-036",
+   "region": "India",
+   "team": "Iron and Folic Acid India",
+   "title": "Multi-source coverage data reconciliation",
+   "stage": "Idea",
+   "description": "Map PPM, HMIS and eAushadhi data to common geographic units and flag discrepancies in coverage figures.",
+   "family": "Data pipelines and reconciliation",
+   "scoping": "Scoped a lot",
+   "country": "India",
+   "programType": "Program",
+   "sources": [
+    "S08",
+    "S09",
+    "S26",
+    "S39"
+   ],
+   "aiType": "Dashboard/Data Viz"
+  },
+  {
+   "id": "AI-037",
+   "region": "India",
+   "team": "Iron and Folic Acid India",
+   "title": "IFA hotline for school children",
+   "stage": "Idea",
+   "description": "Hotline for children and adolescents with questions about IFA and school health.",
+   "family": "Demand and targeting",
+   "scoping": "Scoped a little",
+   "country": "India",
+   "programType": "Program",
+   "sources": [
+    "S01"
+   ],
+   "aiType": "Data QA/Analysis"
+  },
+  {
+   "id": "AI-038",
+   "region": "India",
+   "team": "Iron and Folic Acid India",
+   "title": "IFA school-day planning optimisation",
+   "stage": "Idea",
+   "description": "Rank schools by expected attendance on a given day to prioritise IFA visits.",
+   "family": "Demand and targeting",
+   "scoping": "Scoped a little",
+   "country": "India",
+   "programType": "Program",
+   "sources": [
+    "S28"
+   ],
+   "aiType": "Data QA/Analysis"
+  },
+  {
+   "id": "AI-039",
+   "region": "India",
+   "team": "Iron and Folic Acid India",
+   "title": "Personalised nudges to parents to give IFA",
+   "stage": "Idea",
+   "description": "ML-tested messages nudging parents to give IFA to their children; parked until the programme shifts to demand generation.",
+   "family": "Demand and targeting",
+   "scoping": "Scoped a little",
+   "country": "India",
+   "programType": "Program",
+   "sources": [
+    "S13",
+    "S16",
+    "S32"
+   ],
+   "aiType": "Automated Comms/Alerts"
+  },
+  {
+   "id": "AI-040",
+   "region": "India",
+   "team": "Iron and Folic Acid India",
+   "title": "IFA consumption and compliance flags (quarterly to weekly)",
+   "stage": "Idea",
+   "description": "AI reads monthly IFA data and gives reviewers a ranked list of at-risk blocks with reasons, weekly instead of quarterly.",
+   "family": "Early warning for programme drift",
+   "scoping": "Scoped a lot",
+   "country": "India",
+   "programType": "Program",
+   "sources": [
+    "S25",
+    "S26",
+    "S30"
+   ],
+   "aiType": "Data QA/Analysis"
+  },
+  {
+   "id": "AI-041",
+   "region": "India",
+   "team": "Iron and Folic Acid India",
+   "title": "IFA district transition-risk prediction",
+   "stage": "Idea",
+   "description": "Predict which districts are drifting from transition timelines across 500+ blocks and 14 activities, before the quarterly review.",
+   "family": "Early warning for programme drift",
+   "scoping": "Scoped a lot",
+   "country": "India",
+   "programType": "Program",
+   "sources": [
+    "S24",
+    "S25",
+    "S26",
+    "S30",
+    "S51"
+   ],
+   "aiType": "Data QA/Analysis"
+  },
+  {
+   "id": "AI-042",
+   "region": "India",
+   "team": "Iron and Folic Acid India",
+   "title": "Frontline worker chatbot on IFA protocols",
+   "stage": "Idea",
+   "description": "Q&A bot on IFA protocols and edge cases; dropped because workers lack time, not information.",
+   "family": "Field staff copilots",
+   "scoping": "Scoped a little",
+   "country": "India",
+   "programType": "Program",
+   "sources": [
+    "S13",
+    "S16",
+    "S32"
+   ],
+   "aiType": "Chatbot/Q&A"
+  },
+  {
+   "id": "AI-043",
+   "region": "India",
+   "team": "Iron and Folic Acid India",
+   "title": "Onboarding and compliance chatbot for IFA RCs and FCs",
+   "stage": "Idea",
+   "description": "SOP and onboarding copilot for new RCs and FCs; could later serve government frontline workers.",
+   "family": "Field staff copilots",
+   "scoping": "Scoped a little",
+   "country": "India",
+   "programType": "Program",
+   "sources": [
+    "S24",
+    "S26",
+    "S30",
+    "S51"
+   ],
+   "aiType": "Chatbot/Q&A"
+  },
+  {
+   "id": "AI-044",
+   "region": "India",
+   "team": "Iron and Folic Acid India",
+   "title": "Agentic inventory management (moonshot)",
+   "stage": "Idea",
+   "description": "Agents place logistics requests and manufacturer orders automatically on top of the stock data systems.",
+   "family": "Government decision support",
+   "scoping": "Scoped a lot",
+   "country": "India",
+   "programType": "Program",
+   "sources": [
+    "S11",
+    "S16",
+    "S22"
+   ],
+   "aiType": "Workflow/Process Automation"
+  },
+  {
+   "id": "AI-045",
+   "region": "India",
+   "team": "Iron and Folic Acid India",
+   "title": "Government review dashboard with auto tables and emails",
+   "stage": "Idea",
+   "description": "Automate review tables, colour-coded coverage flags and pre-drafted emails for district coordinators.",
+   "family": "Government decision support",
+   "scoping": "Scoped a little",
+   "country": "India",
+   "programType": "Program",
+   "sources": [
+    "S08",
+    "S09",
+    "S39"
+   ],
+   "aiType": "Dashboard/Data Viz"
+  },
+  {
+   "id": "AI-046",
+   "region": "India",
+   "team": "Iron and Folic Acid India",
+   "title": "Real-time ATA dashboards with email triggers",
+   "stage": "Idea",
+   "description": "Live dashboards track government transition activities and send email triggers and summaries.",
+   "family": "Government decision support",
+   "scoping": "Scoped a little",
+   "country": "India",
+   "programType": "Program",
+   "sources": [
+    "S26",
+    "S33",
+    "S34",
+    "S35"
+   ],
+   "aiType": "Dashboard/Data Viz"
+  },
+  {
+   "id": "AI-047",
+   "region": "India",
+   "team": "Iron and Folic Acid India",
+   "title": "Stock decision support for district and block officials",
+   "stage": "Idea",
+   "description": "Reconcile 3-4 stock databases, flag stockouts, anomalies and near-expiry surplus, and give officials plain-language recommendations and troubleshooting on moving stock.",
+   "family": "Government decision support",
+   "scoping": "Scoped a lot",
+   "country": "India",
+   "programType": "Program",
+   "sources": [
+    "S08",
+    "S09",
+    "S11",
+    "S12",
+    "S13",
+    "S16",
+    "S18",
+    "S22",
+    "S26",
+    "S29",
+    "S31",
+    "S39",
+    "S40",
+    "S41",
+    "S48",
+    "S50"
+   ],
+   "aiType": "Workflow/Process Automation"
+  },
+  {
+   "id": "AI-048",
+   "region": "India",
+   "team": "Iron and Folic Acid India",
+   "title": "Last-mile stockout notification by voice",
+   "stage": "Idea",
+   "description": "ASHAs, health centres and teachers report \"stockout\" and quantity needed by phone call instead of paper indents.",
+   "family": "Last-mile stock signals",
+   "scoping": "Scoped a lot",
+   "country": "India",
+   "programType": "Program",
+   "sources": [
+    "S01",
+    "S11",
+    "S12",
+    "S13",
+    "S16",
+    "S18",
+    "S20",
+    "S29",
+    "S31"
+   ],
+   "aiType": "Automated Comms/Alerts"
+  },
+  {
+   "id": "AI-049",
+   "region": "India",
+   "team": "Iron and Folic Acid India",
+   "title": "OCR for last-mile inventory data entry",
+   "stage": "Idea",
+   "description": "App photographs stock registers, extracts line items and lets the user confirm before writing to the system.",
+   "family": "Photo-to-data registers (OCR)",
+   "scoping": "Scoped a lot",
+   "country": "India",
+   "programType": "Program",
+   "sources": [
+    "S25",
+    "S26"
+   ],
+   "aiType": "Document Drafting"
+  },
+  {
+   "id": "AI-050",
+   "region": "India",
+   "team": "Iron and Folic Acid India",
+   "title": "OCR of school IFA registers",
+   "stage": "Idea",
+   "description": "Teachers photograph IFA registers; OCR reads them and sends dose and stock data to the block MIS.",
+   "family": "Photo-to-data registers (OCR)",
+   "scoping": "Scoped a lot",
+   "country": "India",
+   "programType": "Program",
+   "sources": [
+    "S01",
+    "S08",
+    "S09",
+    "S11",
+    "S12",
+    "S13",
+    "S16",
+    "S18",
+    "S21",
+    "S29",
+    "S40",
+    "S41"
+   ],
+   "aiType": "Workflow/Process Automation"
+  },
+  {
+   "id": "AI-051",
+   "region": "India",
+   "team": "Iron and Folic Acid India",
+   "title": "IFA procurement bid-document verification",
+   "stage": "Idea",
+   "description": "Check government bid documents against required clauses and flag compliant bidders.",
+   "family": "Procurement",
+   "scoping": "Scoped a little",
+   "country": "India",
+   "programType": "Program",
+   "sources": [
+    "S08",
+    "S09",
+    "S39",
+    "S40"
+   ],
+   "aiType": "Data QA/Analysis"
+  },
+  {
+   "id": "AI-052",
+   "region": "India",
+   "team": "Iron and Folic Acid India",
+   "title": "IFA theory-of-change signal synthesis",
+   "stage": "Idea",
+   "description": "LLM synthesises numeric and text signals against the programme theory of change.",
+   "family": "Reporting automation",
+   "scoping": "Scoped a little",
+   "country": "India",
+   "programType": "Program",
+   "sources": [
+    "S08",
+    "S09",
+    "S39"
+   ],
+   "aiType": "Data QA/Analysis"
+  },
+  {
+   "id": "AI-053",
+   "region": "India",
+   "team": "Iron and Folic Acid India",
+   "title": "Internal multi-state IFA reporting automation",
+   "stage": "Idea",
+   "description": "Standardise state IFA reports in different formats into consolidated donor and global reports.",
+   "family": "Reporting automation",
+   "scoping": "Scoped a little",
+   "country": "India",
+   "programType": "Program",
+   "sources": [
+    "S08",
+    "S09",
+    "S39"
+   ],
+   "aiType": "Workflow/Process Automation"
+  },
+  {
+   "id": "AI-054",
+   "region": "India",
+   "team": "Iron and Folic Acid India",
+   "title": "Summer vacation IFA compliance monitoring",
+   "stage": "Idea",
+   "description": "Web form and live dashboard tracking IFA compliance during summer vacation.",
+   "family": "Reporting automation",
+   "scoping": "Scoped a little",
+   "country": "India",
+   "programType": "Program",
+   "sources": [
+    "S33"
+   ],
+   "aiType": "Dashboard/Data Viz"
+  },
+  {
+   "id": "AI-055",
+   "region": "India",
+   "team": "Iron and Folic Acid India",
+   "title": "Fingernail-photo anaemia screening (IFA)",
+   "stage": "Idea",
+   "description": "Same anaemia screening triage applied to the IFA programme.",
+   "family": "Screening and diagnostics",
+   "scoping": "Scoped a little",
+   "country": "India",
+   "programType": "Program",
+   "sources": [
+    "S08",
+    "S09",
+    "S39"
+   ],
+   "aiType": "Workflow/Process Automation"
+  },
+  {
+   "id": "AI-056",
+   "region": "India",
+   "team": "Iron and Folic Acid India",
+   "title": "IFA stockout and lead-time forecasting",
+   "stage": "Idea",
+   "description": "Extract lead-time and dispatch data from contracts and combine with consumption data to forecast which blocks stock out next.",
+   "family": "Stockout forecasting",
+   "scoping": "Scoped a lot",
+   "country": "India",
+   "programType": "Program",
+   "sources": [
+    "S01",
+    "S08",
+    "S09",
+    "S24",
+    "S25",
+    "S26",
+    "S28",
+    "S39",
+    "S48",
+    "S51"
+   ],
+   "aiType": "Data QA/Analysis"
+  },
+  {
+   "id": "AI-057",
+   "region": "India",
+   "team": "Iron and Folic Acid India",
+   "title": "Personalised AI-assisted training for IFA frontline workers",
+   "stage": "Idea",
+   "description": "Self-paced, AI-made training content (including IFA comics) as government cuts in-person FLW training under AMB 2.0.",
+   "family": "Training",
+   "scoping": "Scoped a little",
+   "country": "India",
+   "programType": "Program",
+   "sources": [
+    "S13",
+    "S20",
+    "S26",
+    "S32"
+   ],
+   "aiType": "Training/Enablement"
+  },
+  {
+   "id": "AI-058",
+   "region": "India",
+   "team": "Iron and Folic Acid India",
+   "title": "Voice-based field reporting for IFA (ATA RCs, new states)",
+   "stage": "Idea",
+   "description": "Adapt the ISW voice pipeline for IFA regional coordinators: Hindi voice notes become structured reports on transition progress.",
+   "family": "Voice field reporting",
+   "scoping": "Scoped a lot",
+   "country": "India",
+   "programType": "Program",
+   "sources": [
+    "S08",
+    "S09",
+    "S11",
+    "S12",
+    "S13",
+    "S14",
+    "S16",
+    "S18",
+    "S26",
+    "S29",
+    "S39"
+   ],
+   "aiType": "Workflow/Process Automation"
+  },
+  {
+   "id": "AI-059",
+   "region": "Africa",
+   "team": "Deworm the World",
+   "title": "Microplan digitisation and school database sync",
+   "stage": "Idea",
+   "description": "Triangulate DHIS2 school data, reporting templates and treatment records with fuzzy matching to plan MDA.",
+   "family": "Data pipelines and reconciliation",
+   "scoping": "Scoped a lot",
+   "country": "Nigeria",
+   "programType": "Program",
+   "sources": [
+    "S01",
+    "S08",
+    "S09",
+    "S40",
+    "S41"
+   ],
+   "aiType": "Workflow/Process Automation"
+  },
+  {
+   "id": "AI-060",
+   "region": "Africa",
+   "team": "Deworm the World",
+   "title": "Field guidance chatbot for prevalence survey teams",
+   "stage": "Idea",
+   "description": "Chatbot tells survey teams what to do when stool-sample collection goes wrong.",
+   "family": "Field staff copilots",
+   "scoping": "Scoped a little",
+   "country": "",
+   "programType": "Program",
+   "sources": [
+    "S01"
+   ],
+   "aiType": "Chatbot/Q&A"
+  },
+  {
+   "id": "AI-061",
+   "region": "Africa",
+   "team": "Deworm the World",
+   "title": "Supervision checklist compilation during MDA",
+   "stage": "Idea",
+   "description": "Compile supportive supervision checklists and notes during training and MDA.",
+   "family": "Field staff copilots",
+   "scoping": "Idea",
+   "country": "",
+   "programType": "Program",
+   "sources": [
+    "S01"
+   ],
+   "aiType": "Training/Enablement"
+  },
+  {
+   "id": "AI-062",
+   "region": "Africa",
+   "team": "Deworm the World",
+   "title": "NTD/MDA technical knowledge bot",
+   "stage": "Idea",
+   "description": "Q&A bot over EA's NTD guidance, decks and training videos so government focal persons can onboard and troubleshoot during MDA.",
+   "family": "Frontline knowledge bots",
+   "scoping": "Scoped a lot",
+   "country": "Nigeria, Kenya, Pakistan, Malawi, Tanzania",
+   "programType": "Program",
+   "sources": [
+    "S01",
+    "S08",
+    "S09",
+    "S39",
+    "S41"
+   ],
+   "aiType": "Chatbot/Q&A"
+  },
+  {
+   "id": "AI-063",
+   "region": "Africa",
+   "team": "Deworm the World",
+   "title": "District budget review automation",
+   "stage": "Idea",
+   "description": "Check district-council NTD budgets against a template, flag errors and draft feedback.",
+   "family": "Government decision support",
+   "scoping": "Scoped a little",
+   "country": "",
+   "programType": "Program",
+   "sources": [
+    "S01",
+    "S08",
+    "S09",
+    "S39"
+   ],
+   "aiType": "Document Drafting"
+  },
+  {
+   "id": "AI-064",
+   "region": "Africa",
+   "team": "Deworm the World",
+   "title": "Pre-MDA stocktake and stockout reporting calls",
+   "stage": "Idea",
+   "description": "Automate stocktake calls to schools before MDA and let teachers report drug stockouts.",
+   "family": "Last-mile stock signals",
+   "scoping": "Scoped a little",
+   "country": "",
+   "programType": "Program",
+   "sources": [
+    "S01"
+   ],
+   "aiType": "Workflow/Process Automation"
+  },
+  {
+   "id": "AI-065",
+   "region": "Africa",
+   "team": "Deworm the World",
+   "title": "Bulk payment processing and reconciliation (DTW)",
+   "stage": "Idea",
+   "description": "Pull school and teacher data from DHIS, auto-match bank details and reconcile teacher per-diem payment lists.",
+   "family": "Payments",
+   "scoping": "Scoped a lot",
+   "country": "Nigeria",
+   "programType": "Program",
+   "sources": [
+    "S08",
+    "S09",
+    "S40",
+    "S41"
+   ],
+   "aiType": "Workflow/Process Automation"
+  },
+  {
+   "id": "AI-066",
+   "region": "Africa",
+   "team": "Deworm the World",
+   "title": "Level 0 register digitisation for teachers",
+   "stage": "Idea",
+   "description": "Teachers record each child's treatment digitally (or via WhatsApp) at the point of collection.",
+   "family": "Photo-to-data registers (OCR)",
+   "scoping": "Scoped a little",
+   "country": "",
+   "programType": "Program",
+   "sources": [
+    "S01",
+    "S08",
+    "S09",
+    "S40"
+   ],
+   "aiType": "Automated Comms/Alerts"
+  },
+  {
+   "id": "AI-067",
+   "region": "Africa",
+   "team": "Deworm the World",
+   "title": "OCR for DTW attendance and payment forms",
+   "stage": "Idea",
+   "description": "Staff photograph attendance and payment forms; OCR fills the aggregated dataset.",
+   "family": "Photo-to-data registers (OCR)",
+   "scoping": "Scoped a lot",
+   "country": "Nigeria",
+   "programType": "Program",
+   "sources": [
+    "S08",
+    "S09",
+    "S40",
+    "S41"
+   ],
+   "aiType": "Workflow/Process Automation"
+  },
+  {
+   "id": "AI-068",
+   "region": "Africa",
+   "team": "Deworm the World",
+   "title": "Government correspondence repository and drafting assistant",
+   "stage": "Idea",
+   "description": "Searchable store of government letters plus an assistant that drafts new correspondence.",
+   "family": "Programme knowledge tools",
+   "scoping": "Scoped a little",
+   "country": "",
+   "programType": "Program",
+   "sources": [
+    "S08",
+    "S09",
+    "S39"
+   ],
+   "aiType": "Chatbot/Q&A"
+  },
+  {
+   "id": "AI-069",
+   "region": "Africa",
+   "team": "Deworm the World",
+   "title": "Deworming coverage report automation",
+   "stage": "Idea",
+   "description": "Compute school coverage rates from treatment data and flag low-coverage schools for follow-up.",
+   "family": "Reporting automation",
+   "scoping": "Scoped a little",
+   "country": "",
+   "programType": "Program",
+   "sources": [
+    "S02",
+    "S06",
+    "S08",
+    "S09",
+    "S39"
+   ],
+   "aiType": "Workflow/Process Automation"
+  },
+  {
+   "id": "AI-070",
+   "region": "Africa",
+   "team": "Deworm the World",
+   "title": "Prevalence and impact survey report drafting",
+   "stage": "Idea",
+   "description": "Draft survey reports from standard outputs such as prevalence maps and confidence intervals.",
+   "family": "Reporting automation",
+   "scoping": "Scoped a little",
+   "country": "Nigeria",
+   "programType": "Program",
+   "sources": [
+    "S08",
+    "S09",
+    "S39"
+   ],
+   "aiType": "Dashboard/Data Viz"
+  },
+  {
+   "id": "AI-071",
+   "region": "Africa",
+   "team": "Deworm the World",
+   "title": "Real-time MDA coverage monitoring",
+   "stage": "Idea",
+   "description": "Push automatic updates to stakeholders as MDA data arrives; join the national DHIS2 real-time MDA reporting.",
+   "family": "Reporting automation",
+   "scoping": "Scoped a little",
+   "country": "Nigeria",
+   "programType": "Program",
+   "sources": [
+    "S01",
+    "S08",
+    "S09",
+    "S40"
+   ],
+   "aiType": "Workflow/Process Automation"
+  },
+  {
+   "id": "AI-072",
+   "region": "Africa",
+   "team": "Deworm the World",
+   "title": "Commodity stock management tool (DTW)",
+   "stage": "Idea",
+   "description": "Track commodity balances at state and LGA level and anticipate drug stockouts.",
+   "family": "Stockout forecasting",
+   "scoping": "Scoped a little",
+   "country": "Nigeria",
+   "programType": "Program",
+   "sources": [
+    "S01",
+    "S08",
+    "S09",
+    "S40"
+   ],
+   "aiType": "Data QA/Analysis"
+  },
+  {
+   "id": "AI-073",
+   "region": "Africa",
+   "team": "Deworm the World",
+   "title": "IVR and WhatsApp training engagement analytics (DTW)",
+   "stage": "Idea",
+   "description": "Dashboard of engagement per module and worker that flags low-engagement trainees.",
+   "family": "Training",
+   "scoping": "Scoped a lot",
+   "country": "Nigeria",
+   "programType": "Program",
+   "sources": [
+    "S08",
+    "S09",
+    "S40",
+    "S41"
+   ],
+   "aiType": "Automated Comms/Alerts"
+  },
+  {
+   "id": "AI-074",
+   "region": "Africa",
+   "team": "IDG",
+   "title": "Knowledge hub for immunisation ambassadors",
+   "stage": "Idea",
+   "description": "AI knowledge hub for about 1,200 community immunisation ambassadors.",
+   "family": "Frontline knowledge bots",
+   "scoping": "Idea",
+   "country": "Nigeria",
+   "programType": "Program",
+   "sources": [
+    "S10"
+   ],
+   "aiType": "Knowledge Assistant/Search"
+  },
+  {
+   "id": "AI-075",
+   "region": "Africa",
+   "team": "IDG",
+   "title": "Conversational AI agent for caregivers",
+   "stage": "Idea",
+   "description": "Caregivers press 2 during the reminder call to talk to a conversational AI agent.",
+   "family": "IVR and voice outreach",
+   "scoping": "Idea",
+   "country": "Nigeria",
+   "programType": "Program",
+   "sources": [
+    "S10"
+   ],
+   "aiType": "Automated Comms/Alerts"
+  },
+  {
+   "id": "AI-076",
+   "region": "Africa",
+   "team": "IDG",
+   "title": "Immunisation demand-generation tooling",
+   "stage": "Idea",
+   "description": "Cost-effective SMS and voice messaging, phone capture from registers, ambassador tracking and beneficiary payments.",
+   "family": "IVR and voice outreach",
+   "scoping": "Scoped a little",
+   "country": "Nigeria",
+   "programType": "Program",
+   "sources": [
+    "S08",
+    "S09",
+    "S39"
+   ],
+   "aiType": "Automated Comms/Alerts"
+  },
+  {
+   "id": "AI-077",
+   "region": "Africa",
+   "team": "IDG",
+   "title": "Personalised IVR immunisation reminders",
+   "stage": "Piloting",
+   "description": "Day-before IVR calls that name the child, facility and immunisation day in Hausa or Yoruba using AI text-to-speech. IDG pod, Nasarawa and Oyo.",
+   "family": "IVR and voice outreach",
+   "scoping": "Pod",
+   "country": "Nigeria",
+   "programType": "Program",
+   "sources": [
+    "S10"
+   ],
+   "aiType": "Automated Comms/Alerts"
+  },
+  {
+   "id": "AI-078",
+   "region": "Africa",
+   "team": "IDG",
+   "title": "WhatsApp group agent for caregivers",
+   "stage": "Idea",
+   "description": "AI agent in caregiver WhatsApp groups.",
+   "family": "IVR and voice outreach",
+   "scoping": "Idea",
+   "country": "Nigeria",
+   "programType": "Program",
+   "sources": [
+    "S10"
+   ],
+   "aiType": "Automated Comms/Alerts"
+  },
+  {
+   "id": "AI-079",
+   "region": "Africa",
+   "team": "MMS",
+   "title": "Adverse event management assistant",
+   "stage": "Idea",
+   "description": "Guidance for handling adverse events.",
+   "family": "Field staff copilots",
+   "scoping": "Idea",
+   "country": "",
+   "programType": "Program",
+   "sources": [
+    "S01"
+   ],
+   "aiType": "Chatbot/Q&A"
+  },
+  {
+   "id": "AI-080",
+   "region": "Africa",
+   "team": "MMS",
+   "title": "Interactive supervision surveys with health workers (MMS)",
+   "stage": "Idea",
+   "description": "Interactive surveys check health worker knowledge, fidelity and stock during facility supervision.",
+   "family": "Field staff copilots",
+   "scoping": "Scoped a little",
+   "country": "",
+   "programType": "Program",
+   "sources": [
+    "S01"
+   ],
+   "aiType": "Knowledge Assistant/Search"
+  },
+  {
+   "id": "AI-081",
+   "region": "Africa",
+   "team": "MMS",
+   "title": "Bulk payment processing and reconciliation (MMS)",
+   "stage": "Idea",
+   "description": "Same payment automation pipeline applied to MMS payment rounds.",
+   "family": "Payments",
+   "scoping": "Scoped a lot",
+   "country": "Nigeria",
+   "programType": "Program",
+   "sources": [
+    "S08",
+    "S09",
+    "S40",
+    "S41"
+   ],
+   "aiType": "Workflow/Process Automation"
+  },
+  {
+   "id": "AI-082",
+   "region": "Africa",
+   "team": "MMS",
+   "title": "OCR for ANC registers with record linkage (MMS)",
+   "stage": "Idea",
+   "description": "OCR reads government ANC registers and links records across visits to compute indicators for DHIS2.",
+   "family": "Photo-to-data registers (OCR)",
+   "scoping": "Scoped a lot",
+   "country": "Nigeria",
+   "programType": "Program",
+   "sources": [
+    "S01",
+    "S08",
+    "S09",
+    "S39",
+    "S40",
+    "S41"
+   ],
+   "aiType": "Workflow/Process Automation"
+  },
+  {
+   "id": "AI-083",
+   "region": "Africa",
+   "team": "MMS",
+   "title": "Nutrition review deck automation and recommendations",
+   "stage": "Idea",
+   "description": "Generate district review decks and recommendations for officials from routine monitoring data.",
+   "family": "Reporting automation",
+   "scoping": "Scoped a little",
+   "country": "",
+   "programType": "Program",
+   "sources": [
+    "S01",
+    "S08",
+    "S09",
+    "S39"
+   ],
+   "aiType": "Workflow/Process Automation"
+  },
+  {
+   "id": "AI-084",
+   "region": "Africa",
+   "team": "MMS",
+   "title": "Commodity stock management tool (MMS)",
+   "stage": "Idea",
+   "description": "Track MMS commodity balances at state and LGA level.",
+   "family": "Stockout forecasting",
+   "scoping": "Scoped a little",
+   "country": "Nigeria",
+   "programType": "Program",
+   "sources": [
+    "S08",
+    "S09",
+    "S40"
+   ],
+   "aiType": "Data QA/Analysis"
+  },
+  {
+   "id": "AI-085",
+   "region": "Africa",
+   "team": "MMS",
+   "title": "IVR and WhatsApp training engagement analytics (MMS)",
+   "stage": "Idea",
+   "description": "Engagement analytics for MMS training modules.",
+   "family": "Training",
+   "scoping": "Scoped a lot",
+   "country": "Nigeria",
+   "programType": "Program",
+   "sources": [
+    "S08",
+    "S09",
+    "S40",
+    "S41"
+   ],
+   "aiType": "Automated Comms/Alerts"
+  },
+  {
+   "id": "AI-086",
+   "region": "Africa",
+   "team": "MNCH/KMC",
+   "title": "Disease mapping and infection modelling",
+   "stage": "Idea",
+   "description": "Disease mapping and infection modelling.",
+   "family": "Data quality and analysis",
+   "scoping": "Idea",
+   "country": "",
+   "programType": "Program",
+   "sources": [
+    "S01"
+   ],
+   "aiType": "Data QA/Analysis"
+  },
+  {
+   "id": "AI-087",
+   "region": "Africa",
+   "team": "MNCH/KMC",
+   "title": "Next-step guidance for programme roadblocks",
+   "stage": "Idea",
+   "description": "Suggest next steps or options when programmes hit roadblocks.",
+   "family": "Field staff copilots",
+   "scoping": "Idea",
+   "country": "",
+   "programType": "Program",
+   "sources": [
+    "S01"
+   ],
+   "aiType": "Data QA/Analysis"
+  },
+  {
+   "id": "AI-088",
+   "region": "Africa",
+   "team": "MNCH/KMC",
+   "title": "Photo-to-data facility registers (KMC)",
+   "stage": "Idea",
+   "description": "Read photos of facility registers into one dataset and send managers a monthly briefer.",
+   "family": "Photo-to-data registers (OCR)",
+   "scoping": "Scoped a little",
+   "country": "",
+   "programType": "Program",
+   "sources": [
+    "S01"
+   ],
+   "aiType": "Workflow/Process Automation"
+  },
+  {
+   "id": "AI-089",
+   "region": "Africa",
+   "team": "MNCH/KMC",
+   "title": "AI diagnosis from slides",
+   "stage": "Idea",
+   "description": "AI-driven diagnosis from slides.",
+   "family": "Screening and diagnostics",
+   "scoping": "Idea",
+   "country": "",
+   "programType": "Program",
+   "sources": [
+    "S01"
+   ],
+   "aiType": "Data QA/Analysis"
+  },
+  {
+   "id": "AI-090",
+   "region": "Africa",
+   "team": "Reading Glasses",
+   "title": "Q&A support for CHWs (reading glasses)",
+   "stage": "Idea",
+   "description": "Answer questions CHWs face when screening and distributing glasses.",
+   "family": "Frontline knowledge bots",
+   "scoping": "Idea",
+   "country": "",
+   "programType": "Program",
+   "sources": [
+    "S01"
+   ],
+   "aiType": "Chatbot/Q&A"
+  },
+  {
+   "id": "AI-091",
+   "region": "Africa",
+   "team": "Reading Glasses",
+   "title": "AI clinical screening algorithm for glasses",
+   "stage": "Idea",
+   "description": "AI-driven clinical screening algorithm for reading glasses.",
+   "family": "Screening and diagnostics",
+   "scoping": "Idea",
+   "country": "",
+   "programType": "Program",
+   "sources": [
+    "S01"
+   ],
+   "aiType": "Data QA/Analysis"
+  },
+  {
+   "id": "AI-092",
+   "region": "Africa",
+   "team": "Reading Glasses",
+   "title": "Smart glasses audit of CHW screening adherence",
+   "stage": "Idea",
+   "description": "Meta glasses record CHW screening to audit adherence to the screening tool.",
+   "family": "Screening and diagnostics",
+   "scoping": "Idea",
+   "country": "",
+   "programType": "Program",
+   "sources": [
+    "S01"
+   ],
+   "aiType": "Data QA/Analysis"
+  },
+  {
+   "id": "AI-093",
+   "region": "Africa",
+   "team": "Reading Glasses",
+   "title": "Voice-note indicator reporting by CHWs",
+   "stage": "Idea",
+   "description": "CHWs report key indicators, such as glasses distributed, by voice note.",
+   "family": "Voice field reporting",
+   "scoping": "Idea",
+   "country": "",
+   "programType": "Program",
+   "sources": [
+    "S01"
+   ],
+   "aiType": "Data QA/Analysis"
+  },
+  {
+   "id": "AI-094",
+   "region": "Africa",
+   "team": "SQ-LNS",
+   "title": "SQ-LNS estimation pipeline acceleration",
+   "stage": "Idea",
+   "description": "Automate geo-data cleaning of DHS and remote-sensing data and cluster-to-ward mapping for estimates.",
+   "family": "Data pipelines and reconciliation",
+   "scoping": "Scoped a lot",
+   "country": "Nigeria",
+   "programType": "Program",
+   "sources": [
+    "S08",
+    "S09",
+    "S39",
+    "S41"
+   ],
+   "aiType": "Workflow/Process Automation"
+  },
+  {
+   "id": "AI-095",
+   "region": "Africa",
+   "team": "SQ-LNS",
+   "title": "SQ-LNS allocation tool with live data and government front end",
+   "stage": "Idea",
+   "description": "Web front end over the allocation logic with scenario toggles, to target SQ-LNS to the highest-need areas.",
+   "family": "Government decision support",
+   "scoping": "Scoped a lot",
+   "country": "Nigeria",
+   "programType": "Program",
+   "sources": [
+    "S01",
+    "S08",
+    "S09",
+    "S39",
+    "S41"
+   ],
+   "aiType": "Data QA/Analysis"
+  },
+  {
+   "id": "AI-096",
+   "region": "Africa",
+   "team": "SQ-LNS",
+   "title": "Bulk payment processing and reconciliation (SQ-LNS)",
+   "stage": "Idea",
+   "description": "Same payment automation pipeline applied to SQ-LNS payment rounds.",
+   "family": "Payments",
+   "scoping": "Scoped a lot",
+   "country": "Nigeria",
+   "programType": "Program",
+   "sources": [
+    "S08",
+    "S09",
+    "S40",
+    "S41"
+   ],
+   "aiType": "Workflow/Process Automation"
+  },
+  {
+   "id": "AI-097",
+   "region": "Africa",
+   "team": "SQ-LNS",
+   "title": "Register digitisation and OCR (SQ-LNS)",
+   "stage": "Idea",
+   "description": "Health workers photograph completed register pages; OCR replaces manual transcription.",
+   "family": "Photo-to-data registers (OCR)",
+   "scoping": "Scoped a lot",
+   "country": "Nigeria",
+   "programType": "Program",
+   "sources": [
+    "S08",
+    "S09",
+    "S39",
+    "S41"
+   ],
+   "aiType": "Workflow/Process Automation"
+  },
+  {
+   "id": "AI-098",
+   "region": "Africa",
+   "team": "SQ-LNS",
+   "title": "Prevalence and impact survey report drafting (SQ-LNS)",
+   "stage": "Idea",
+   "description": "Draft SQ-LNS survey reports from standard outputs.",
+   "family": "Reporting automation",
+   "scoping": "Scoped a little",
+   "country": "Nigeria",
+   "programType": "Program",
+   "sources": [
+    "S08",
+    "S09",
+    "S39"
+   ],
+   "aiType": "Document Drafting"
+  },
+  {
+   "id": "AI-099",
+   "region": "Africa",
+   "team": "SQ-LNS",
+   "title": "Commodity stock management tool (SQ-LNS)",
+   "stage": "Idea",
+   "description": "Track SQ-LNS commodity balances at state and LGA level.",
+   "family": "Stockout forecasting",
+   "scoping": "Scoped a little",
+   "country": "Nigeria",
+   "programType": "Program",
+   "sources": [
+    "S08",
+    "S09",
+    "S40"
+   ],
+   "aiType": "Data QA/Analysis"
+  },
+  {
+   "id": "AI-100",
+   "region": "Africa",
+   "team": "SQ-LNS",
+   "title": "IVR and WhatsApp training engagement analytics (SQ-LNS)",
+   "stage": "Idea",
+   "description": "Engagement analytics for SQ-LNS training modules.",
+   "family": "Training",
+   "scoping": "Scoped a lot",
+   "country": "Nigeria",
+   "programType": "Program",
+   "sources": [
+    "S08",
+    "S09",
+    "S40",
+    "S41"
+   ],
+   "aiType": "Automated Comms/Alerts"
+  },
+  {
+   "id": "AI-101",
+   "region": "Africa",
+   "team": "Safe Water Now",
+   "title": "Chlorine supply chain and demand forecasting (Safe Water Now)",
+   "stage": "Idea",
+   "description": "Forecast chlorine refills and stockouts from delivery history, device data and seasonality across country warehouses.",
+   "family": "Chlorine supply chain",
+   "scoping": "Scoped a lot",
+   "country": "Kenya, Uganda, Malawi",
+   "programType": "Program",
+   "sources": [
+    "S03",
+    "S06",
+    "S07",
+    "S08",
+    "S09",
+    "S40",
+    "S41"
+   ],
+   "aiType": "Document Drafting"
+  },
+  {
+   "id": "AI-102",
+   "region": "Africa",
+   "team": "Safe Water Now",
+   "title": "Field data harmonisation and contact reconciliation",
+   "stage": "Idea",
+   "description": "Match CSA field data against the call-centre database and flag mismatches.",
+   "family": "Data pipelines and reconciliation",
+   "scoping": "Scoped a lot",
+   "country": "Kenya, Uganda",
+   "programType": "Program",
+   "sources": [
+    "S08",
+    "S09",
+    "S40",
+    "S41"
+   ],
+   "aiType": "Workflow/Process Automation"
+  },
+  {
+   "id": "AI-103",
+   "region": "Africa",
+   "team": "Safe Water Now",
+   "title": "Safe Water Now data pipeline and dashboard",
+   "stage": "Idea",
+   "description": "Unified pipeline of programme data into one dashboard with role-specific reports.",
+   "family": "Data pipelines and reconciliation",
+   "scoping": "Scoped a little",
+   "country": "Kenya, Malawi",
+   "programType": "Program",
+   "sources": [
+    "S08",
+    "S09",
+    "S40"
+   ],
+   "aiType": "Dashboard/Data Viz"
+  },
+  {
+   "id": "AI-104",
+   "region": "Africa",
+   "team": "Safe Water Now",
+   "title": "Remote monitoring of chlorination devices (IoT)",
+   "stage": "Idea",
+   "description": "Sensors send chlorine, flow and status data to a dashboard with anomaly detection.",
+   "family": "Device O&M",
+   "scoping": "Scoped a little",
+   "country": "Kenya, Malawi",
+   "programType": "Program",
+   "sources": [
+    "S08",
+    "S09",
+    "S40"
+   ],
+   "aiType": "Dashboard/Data Viz"
+  },
+  {
+   "id": "AI-105",
+   "region": "Africa",
+   "team": "Safe Water Now",
+   "title": "Community SMS and call-centre automation",
+   "stage": "Idea",
+   "description": "Reconcile contacts, then a voice AI agent handles community calls.",
+   "family": "IVR and voice outreach",
+   "scoping": "Scoped a little",
+   "country": "Kenya, Malawi",
+   "programType": "Program",
+   "sources": [
+    "S08",
+    "S09",
+    "S40"
+   ],
+   "aiType": "Automated Comms/Alerts"
+  },
+  {
+   "id": "AI-106",
+   "region": "Africa",
+   "team": "Safe Water Now",
+   "title": "Qualitative survey analysis (dispenser usage)",
+   "stage": "Idea",
+   "description": "Claude codes open-ended household survey responses on dispenser use; pilot matched human coders 85% of the time.",
+   "family": "Survey quality",
+   "scoping": "Scoped a little",
+   "country": "Kenya, Uganda, Malawi",
+   "programType": "Program",
+   "sources": [
+    "S02",
+    "S06",
+    "S07"
+   ],
+   "aiType": "Data QA/Analysis"
+  },
+  {
+   "id": "AI-107",
+   "region": "Africa",
+   "team": "Syphillis Free Start",
+   "title": "Annual survey analysis speed-up (SFS)",
+   "stage": "Idea",
+   "description": "AI-assisted fact-checking, harmonisation and report drafting once raw survey data arrives.",
+   "family": "Data quality and analysis",
+   "scoping": "Scoped a little",
+   "country": "",
+   "programType": "Program",
+   "sources": [
+    "S08",
+    "S09",
+    "S40"
+   ],
+   "aiType": "Document Drafting"
+  },
+  {
+   "id": "AI-108",
+   "region": "Africa",
+   "team": "Syphillis Free Start",
+   "title": "Country-startup replication accelerator (SFS)",
+   "stage": "Idea",
+   "description": "Adapt existing playbooks, policies, RFPs and JDs to new country contexts.",
+   "family": "Field staff copilots",
+   "scoping": "Scoped a little",
+   "country": "",
+   "programType": "Program",
+   "sources": [
+    "S08",
+    "S09",
+    "S39"
+   ],
+   "aiType": "Data QA/Analysis"
+  },
+  {
+   "id": "AI-109",
+   "region": "Africa",
+   "team": "Syphillis Free Start",
+   "title": "Q&A and refresher bot for SFS frontline staff",
+   "stage": "Idea",
+   "description": "WhatsApp chatbot over SFS training modules that answers nurses' and midwives' protocol questions, covers new test kits and escalates issues.",
+   "family": "Frontline knowledge bots",
+   "scoping": "Scoped a little",
+   "country": "Zambia",
+   "programType": "Program",
+   "sources": [
+    "S01",
+    "S08",
+    "S09",
+    "S39"
+   ],
+   "aiType": "Chatbot/Q&A"
+  },
+  {
+   "id": "AI-110",
+   "region": "Africa",
+   "team": "Syphillis Free Start",
+   "title": "Facility performance and supervision targeting (SFS)",
+   "stage": "Idea",
+   "description": "Combine DHIS2 monthly data with supervision reports to flag under-performing facilities and target supervision.",
+   "family": "Government decision support",
+   "scoping": "Scoped a lot",
+   "country": "Zambia",
+   "programType": "Program",
+   "sources": [
+    "S01",
+    "S08",
+    "S09",
+    "S39",
+    "S41"
+   ],
+   "aiType": "Data QA/Analysis"
+  },
+  {
+   "id": "AI-111",
+   "region": "Africa",
+   "team": "Syphillis Free Start",
+   "title": "Voice follow-up with women who declined care",
+   "stage": "Idea",
+   "description": "Voice or call follow-up with women who declined syphilis testing or treatment.",
+   "family": "IVR and voice outreach",
+   "scoping": "Scoped a little",
+   "country": "",
+   "programType": "Program",
+   "sources": [
+    "S01"
+   ],
+   "aiType": "Data QA/Analysis"
+  },
+  {
+   "id": "AI-112",
+   "region": "Africa",
+   "team": "Syphillis Free Start",
+   "title": "Payment batch verification (SFS)",
+   "stage": "Idea",
+   "description": "Deduplicate payment batches by phone and NRC and flag suspicious entries.",
+   "family": "Payments",
+   "scoping": "Scoped a little",
+   "country": "Zambia",
+   "programType": "Program",
+   "sources": [
+    "S08",
+    "S09",
+    "S39"
+   ],
+   "aiType": "Data QA/Analysis"
+  },
+  {
+   "id": "AI-113",
+   "region": "Africa",
+   "team": "Syphillis Free Start",
+   "title": "OCR for SFS registers and reporting forms",
+   "stage": "Idea",
+   "description": "Staff photograph completed registers and forms; OCR replaces manual transcription.",
+   "family": "Photo-to-data registers (OCR)",
+   "scoping": "Scoped a lot",
+   "country": "Liberia",
+   "programType": "Program",
+   "sources": [
+    "S01",
+    "S08",
+    "S09",
+    "S40",
+    "S41"
+   ],
+   "aiType": "Workflow/Process Automation"
+  },
+  {
+   "id": "AI-114",
+   "region": "Africa",
+   "team": "Syphillis Free Start",
+   "title": "Policy document gap analysis (SFS)",
+   "stage": "Idea",
+   "description": "Claude skill reviews policies against WHO congenital syphilis elimination guidance.",
+   "family": "Policy Q&A assistants",
+   "scoping": "Scoped a little",
+   "country": "",
+   "programType": "Program",
+   "sources": [
+    "S08",
+    "S09",
+    "S39"
+   ],
+   "aiType": "Data QA/Analysis"
+  },
+  {
+   "id": "AI-115",
+   "region": "Africa",
+   "team": "Syphillis Free Start",
+   "title": "TSS report automation from Google Forms",
+   "stage": "Idea",
+   "description": "Summarise supervision visit forms into a templated report.",
+   "family": "Reporting automation",
+   "scoping": "Scoped a little",
+   "country": "Zambia",
+   "programType": "Program",
+   "sources": [
+    "S08",
+    "S09",
+    "S39"
+   ],
+   "aiType": "Workflow/Process Automation"
+  },
+  {
+   "id": "AI-116",
+   "region": "Africa",
+   "team": "Syphillis Free Start",
+   "title": "Supply-chain stockout anticipation (SFS)",
+   "stage": "Idea",
+   "description": "Anticipate stockouts of SFS commodities using MOH supply data.",
+   "family": "Stockout forecasting",
+   "scoping": "Scoped a little",
+   "country": "",
+   "programType": "Program",
+   "sources": [
+    "S01",
+    "S08",
+    "S09",
+    "S40"
+   ],
+   "aiType": "Data QA/Analysis"
+  },
+  {
+   "id": "AI-117",
+   "region": "Africa",
+   "team": "Syphillis Free Start",
+   "title": "Trained staff attrition tracking (SFS)",
+   "stage": "Idea",
+   "description": "Cross-reference training records with DHIS2 screening activity to spot facilities that lost trained staff.",
+   "family": "Training",
+   "scoping": "Scoped a little",
+   "country": "Zambia",
+   "programType": "Program",
+   "sources": [
+    "S08",
+    "S09",
+    "S39"
+   ],
+   "aiType": "Training/Enablement"
+  },
+  {
+   "id": "AI-118",
+   "region": "Africa",
+   "team": "Syphillis Free Start",
+   "title": "Training data analysis (SFS)",
+   "stage": "Idea",
+   "description": "Analyse pre and post-test scores and facility readiness from training forms.",
+   "family": "Training",
+   "scoping": "Scoped a little",
+   "country": "",
+   "programType": "Program",
+   "sources": [
+    "S08",
+    "S09",
+    "S39"
+   ],
+   "aiType": "Training/Enablement"
+  },
+  {
+   "id": "AI-119",
+   "region": "Africa",
+   "team": "Program",
+   "title": "Nutrition messaging for teachers, parents and out-of-school girls",
+   "stage": "Idea",
+   "description": "Messaging and two-way chatbots on nutrition and IFA for teachers, parents and out-of-school girls.",
+   "family": "Demand and targeting",
+   "scoping": "Scoped a little",
+   "country": "",
+   "programType": "Program",
+   "sources": [
+    "S01"
+   ],
+   "aiType": "Chatbot/Q&A"
+  },
+  {
+   "id": "AI-120",
+   "region": "Africa",
+   "team": "Program",
+   "title": "Community or health-worker AI tool (discovery)",
+   "stage": "Idea",
+   "description": "Explore a chatbot or job aid for health workers or communities, co-designed with government.",
+   "family": "Frontline knowledge bots",
+   "scoping": "Scoped a little",
+   "country": "",
+   "programType": "Program",
+   "sources": [
+    "S07"
+   ],
+   "aiType": "Chatbot/Q&A"
+  },
+  {
+   "id": "AI-121",
+   "region": "Africa",
+   "team": "Program",
+   "title": "Teacher reminders and two-way IFA ordering (school health)",
+   "stage": "Idea",
+   "description": "Remind teachers to give IFA weekly and let them order IFA through two-way messages.",
+   "family": "Last-mile stock signals",
+   "scoping": "Scoped a little",
+   "country": "Malawi",
+   "programType": "Program",
+   "sources": [
+    "S01"
+   ],
+   "aiType": "Automated Comms/Alerts"
+  },
+  {
+   "id": "AI-122",
+   "region": "Africa",
+   "team": "Program",
+   "title": "Child health records on the school platform",
+   "stage": "Idea",
+   "description": "Record child health and nutrition status at school and use AI to suggest support.",
+   "family": "Screening and diagnostics",
+   "scoping": "Idea",
+   "country": "",
+   "programType": "Program",
+   "sources": [
+    "S01"
+   ],
+   "aiType": "Data QA/Analysis"
+  },
+  {
+   "id": "AI-123",
+   "region": "Africa",
+   "team": "Program",
+   "title": "Malaria screening with AI",
+   "stage": "Idea",
+   "description": "Explore whether AI can help screen for malaria.",
+   "family": "Screening and diagnostics",
+   "scoping": "Idea",
+   "country": "",
+   "programType": "Program",
+   "sources": [
+    "S01"
+   ],
+   "aiType": "Data QA/Analysis"
+  },
+  {
+   "id": "AI-124",
+   "region": "Africa",
+   "team": "Program",
+   "title": "School IFA stockout prediction (school health)",
+   "stage": "Idea",
+   "description": "Use 1.5 years of school monitoring data to predict where stockouts are likely.",
+   "family": "Stockout forecasting",
+   "scoping": "Scoped a little",
+   "country": "",
+   "programType": "Program",
+   "sources": [
+    "S01"
+   ],
+   "aiType": "Data QA/Analysis"
+  },
+  {
+   "id": "AI-125",
+   "region": "Africa",
+   "team": "Program",
+   "title": "Voice reporting for Africa programmes",
+   "stage": "Idea",
+   "description": "Extend the India voice reporting pipeline to Africa programmes.",
+   "family": "Voice field reporting",
+   "scoping": "Scoped a little",
+   "country": "",
+   "programType": "Program",
+   "sources": [
+    "S14",
+    "S18"
+   ],
+   "aiType": "Workflow/Process Automation"
+  },
+  {
+   "id": "AI-126",
+   "region": "Global",
+   "team": "Deworm the World",
+   "title": "Government-operable MBG prevalence mapping",
+   "stage": "Idea",
+   "description": "Interface lets national NTD programmes run model-based geostatistics and get interpreted prevalence maps.",
+   "family": "Government decision support",
+   "scoping": "Scoped a little",
+   "country": "",
+   "programType": "Program",
+   "sources": [
+    "S01",
+    "S08",
+    "S09",
+    "S39"
+   ],
+   "aiType": "Dashboard/Data Viz"
+  },
+  {
+   "id": "AI-127",
+   "region": "Global",
+   "team": "Deworm the World",
+   "title": "Prevalence resurgence calculator for governments",
+   "stage": "Idea",
+   "description": "Officials enter surveillance figures and get an interpreted resurgence risk.",
+   "family": "Government decision support",
+   "scoping": "Scoped a little",
+   "country": "",
+   "programType": "Program",
+   "sources": [
+    "S08",
+    "S09",
+    "S39"
+   ],
+   "aiType": "Data QA/Analysis"
+  },
+  {
+   "id": "AI-128",
+   "region": "Global",
+   "team": "Deworm the World",
+   "title": "Remote and hybrid training for teachers",
+   "stage": "Idea",
+   "description": "Video, quiz and WhatsApp refreshers for experienced teachers to cut cascade training cost.",
+   "family": "Training",
+   "scoping": "Scoped a little",
+   "country": "",
+   "programType": "Program",
+   "sources": [
+    "S01",
+    "S08",
+    "S09",
+    "S39"
+   ],
+   "aiType": "Automated Comms/Alerts"
+  },
+  {
+   "id": "AI-129",
+   "region": "Global",
+   "team": "MMS",
+   "title": "Fingernail-photo anaemia screening (MMS)",
+   "stage": "Idea",
+   "description": "Third-party fingernail-photo app as a non-invasive anaemia screening step at ANC visits.",
+   "family": "Screening and diagnostics",
+   "scoping": "Scoped a little",
+   "country": "",
+   "programType": "Program",
+   "sources": [
+    "S01",
+    "S08",
+    "S09",
+    "S39"
+   ],
+   "aiType": "Data QA/Analysis"
+  },
+  {
+   "id": "AI-130",
+   "region": "Global",
+   "team": "Safe Water Now",
+   "title": "Digitise and mine Safe Water data since inception",
+   "stage": "Idea",
+   "description": "Consolidate all dispenser programme and MLE data and mine it for lessons.",
+   "family": "Data pipelines and reconciliation",
+   "scoping": "Scoped a little",
+   "country": "",
+   "programType": "Program",
+   "sources": [
+    "S01"
+   ],
+   "aiType": "Workflow/Process Automation"
+  },
+  {
+   "id": "AI-131",
+   "region": "Global",
+   "team": "Safe Water Now",
+   "title": "Chlorination Q&A line for communities",
+   "stage": "Idea",
+   "description": "Local-language phone or chat line that answers fears and questions about chlorination.",
+   "family": "Frontline knowledge bots",
+   "scoping": "Scoped a little",
+   "country": "",
+   "programType": "Program",
+   "sources": [
+    "S01"
+   ],
+   "aiType": "Chatbot/Q&A"
+  },
+  {
+   "id": "AI-132",
+   "region": "Global",
+   "team": "Safe Water Now",
+   "title": "Community sensitisation tools for low-literacy settings",
+   "stage": "Idea",
+   "description": "AI-adapted messaging for feature-phone, low-literacy settings; mechanism undefined.",
+   "family": "Pushback and adoption",
+   "scoping": "Idea",
+   "country": "",
+   "programType": "Program",
+   "sources": [
+    "S08",
+    "S09",
+    "S40"
+   ],
+   "aiType": "Data QA/Analysis"
+  },
+  {
+   "id": "AI-133",
+   "region": "India",
+   "team": "Communications",
+   "title": "Branding assistant for comms",
+   "stage": "Idea",
+   "description": "Claude Project answers branding questions with current links and guidance.",
+   "family": "Comms content",
+   "scoping": "Scoped a little",
+   "country": "India",
+   "programType": "Internal",
+   "sources": [
+    "S33",
+    "S34",
+    "S35"
+   ],
+   "aiType": "Chatbot/Q&A"
+  },
+  {
+   "id": "AI-134",
+   "region": "India",
+   "team": "Communications",
+   "title": "Special days tracker and social media planner",
+   "stage": "Idea",
+   "description": "AI calendar of global days that suggests themes and drafts posts for review.",
+   "family": "Comms content",
+   "scoping": "Scoped a little",
+   "country": "India",
+   "programType": "Internal",
+   "sources": [
+    "S34",
+    "S35"
+   ],
+   "aiType": "Document Drafting"
+  },
+  {
+   "id": "AI-135",
+   "region": "India",
+   "team": "Finance",
+   "title": "Bills tracking sheet",
+   "stage": "Idea",
+   "description": "Track all bills received, allocated and processed.",
+   "family": "Finance automation",
+   "scoping": "Idea",
+   "country": "India",
+   "programType": "Internal",
+   "sources": [
+    "S34",
+    "S35"
+   ],
+   "aiType": "Data QA/Analysis"
+  },
+  {
+   "id": "AI-136",
+   "region": "India",
+   "team": "Finance",
+   "title": "Budget forecasting",
+   "stage": "Idea",
+   "description": "Forecast spending from past budgets and actuals to cut over-budgeting; waits on Planful integration.",
+   "family": "Finance automation",
+   "scoping": "Scoped a little",
+   "country": "India",
+   "programType": "Internal",
+   "sources": [
+    "S28",
+    "S48",
+    "S51"
+   ],
+   "aiType": "Data QA/Analysis"
+  },
+  {
+   "id": "AI-137",
+   "region": "India",
+   "team": "Finance",
+   "title": "Expenditure tagging with OCR (Planful)",
+   "stage": "Idea",
+   "description": "Auto-tag each expenditure to a budget category instead of manual tagging, which causes errors that go unflagged for months.",
+   "family": "Finance automation",
+   "scoping": "Scoped a lot",
+   "country": "India",
+   "programType": "Internal",
+   "sources": [
+    "S28",
+    "S30",
+    "S48"
+   ],
+   "aiType": "Workflow/Process Automation"
+  },
+  {
+   "id": "AI-138",
+   "region": "India",
+   "team": "Finance",
+   "title": "Finance compliance support",
+   "stage": "Idea",
+   "description": "AI support for finance compliance checks; Cat B, after Planful integration.",
+   "family": "Finance automation",
+   "scoping": "Scoped a little",
+   "country": "India",
+   "programType": "Internal",
+   "sources": [
+    "S28",
+    "S48",
+    "S50"
+   ],
+   "aiType": "Data QA/Analysis"
+  },
+  {
+   "id": "AI-139",
+   "region": "India",
+   "team": "Finance",
+   "title": "Finance deadline reminders",
+   "stage": "Idea",
+   "description": "Automated Slack reminders for finance deadlines.",
+   "family": "Finance automation",
+   "scoping": "Scoped a little",
+   "country": "India",
+   "programType": "Internal",
+   "sources": [
+    "S33",
+    "S34",
+    "S35"
+   ],
+   "aiType": "Automated Comms/Alerts"
+  },
+  {
+   "id": "AI-140",
+   "region": "India",
+   "team": "Finance",
+   "title": "PAL template to Tally upload automation",
+   "stage": "Idea",
+   "description": "Python script, built with AI help, automates uploads from the PAL template into Tally.",
+   "family": "Finance automation",
+   "scoping": "Scoped a little",
+   "country": "India",
+   "programType": "Internal",
+   "sources": [
+    "S34",
+    "S35",
+    "S48",
+    "S51"
+   ],
+   "aiType": "Workflow/Process Automation"
+  },
+  {
+   "id": "AI-141",
+   "region": "India",
+   "team": "MLE",
+   "title": "Smart unified dashboards with plain-English questions",
+   "stage": "Idea",
+   "description": "Ask dashboards questions in plain English; a semantic layer and deterministic engine compute the answer.",
+   "family": "Dashboards and data access",
+   "scoping": "Scoped a lot",
+   "country": "India",
+   "programType": "Internal",
+   "sources": [
+    "S25",
+    "S26",
+    "S28",
+    "S30"
+   ],
+   "aiType": "Chatbot/Q&A"
+  },
+  {
+   "id": "AI-142",
+   "region": "India",
+   "team": "MLE",
+   "title": "MLE data quality check automation",
+   "stage": "Idea",
+   "description": "Automate manual data quality checks and order flags by priority.",
+   "family": "Data quality and analysis",
+   "scoping": "Scoped a little",
+   "country": "India",
+   "programType": "Internal",
+   "sources": [
+    "S26",
+    "S28",
+    "S34",
+    "S35",
+    "S51"
+   ],
+   "aiType": "Workflow/Process Automation"
+  },
+  {
+   "id": "AI-143",
+   "region": "India",
+   "team": "MLE",
+   "title": "Automated audio audits for survey quality",
+   "stage": "Idea",
+   "description": "AI screens survey audio to flag protocol deviations, cutting manual spot checks and back checks.",
+   "family": "Survey quality",
+   "scoping": "Scoped a lot",
+   "country": "India",
+   "programType": "Internal",
+   "sources": [
+    "S24",
+    "S25",
+    "S26",
+    "S30",
+    "S49"
+   ],
+   "aiType": "Workflow/Process Automation"
+  },
+  {
+   "id": "AI-144",
+   "region": "India",
+   "team": "Operations",
+   "title": "Ops agreement tracker with deadline reminders",
+   "stage": "Idea",
+   "description": "Dashboard of ops agreements with automatic deadline reminders.",
+   "family": "Contract and agreement tracking",
+   "scoping": "Scoped a little",
+   "country": "India",
+   "programType": "Internal",
+   "sources": [
+    "S33",
+    "S34",
+    "S35",
+    "S51"
+   ],
+   "aiType": "Automated Comms/Alerts"
+  },
+  {
+   "id": "AI-145",
+   "region": "India",
+   "team": "Operations",
+   "title": "Agreement and SOW drafting Claude Project",
+   "stage": "Idea",
+   "description": "Claude Project drafts agreements with SOWs.",
+   "family": "Procurement",
+   "scoping": "Scoped a little",
+   "country": "India",
+   "programType": "Internal",
+   "sources": [
+    "S34",
+    "S35"
+   ],
+   "aiType": "Document Drafting"
+  },
+  {
+   "id": "AI-146",
+   "region": "India",
+   "team": "Operations",
+   "title": "Contract addendum Claude Project",
+   "stage": "Idea",
+   "description": "Claude Project drafts contract addendums.",
+   "family": "Procurement",
+   "scoping": "Scoped a little",
+   "country": "India",
+   "programType": "Internal",
+   "sources": [
+    "S34",
+    "S35"
+   ],
+   "aiType": "Document Drafting"
+  },
+  {
+   "id": "AI-147",
+   "region": "India",
+   "team": "Operations",
+   "title": "Procurement comparative sheet Claude Project",
+   "stage": "Idea",
+   "description": "Claude Project builds procurement comparative sheets.",
+   "family": "Procurement",
+   "scoping": "Scoped a little",
+   "country": "India",
+   "programType": "Internal",
+   "sources": [
+    "S34",
+    "S35"
+   ],
+   "aiType": "Data QA/Analysis"
+  },
+  {
+   "id": "AI-148",
+   "region": "India",
+   "team": "Operations",
+   "title": "Vendor set-up project",
+   "stage": "Idea",
+   "description": "Vendor set-up project; scope not defined.",
+   "family": "Procurement",
+   "scoping": "Idea",
+   "country": "India",
+   "programType": "Internal",
+   "sources": [
+    "S34",
+    "S35"
+   ],
+   "aiType": "Data QA/Analysis"
+  },
+  {
+   "id": "AI-149",
+   "region": "India",
+   "team": "Operations",
+   "title": "Out-of-hours travel request routing",
+   "stage": "Idea",
+   "description": "Route out-of-hours travel requests to the agency, with travel policy built in.",
+   "family": "Travel",
+   "scoping": "Scoped a little",
+   "country": "India",
+   "programType": "Internal",
+   "sources": [
+    "S34",
+    "S35",
+    "S51"
+   ],
+   "aiType": "Workflow/Process Automation"
+  },
+  {
+   "id": "AI-150",
+   "region": "India",
+   "team": "People & Culture",
+   "title": "Ask P&C chatbot",
+   "stage": "Idea",
+   "description": "HR Q&A chatbot over People & Culture policies.",
+   "family": "Policy Q&A assistants",
+   "scoping": "Scoped a little",
+   "country": "India",
+   "programType": "Internal",
+   "sources": [
+    "S33",
+    "S34",
+    "S35"
+   ],
+   "aiType": "Chatbot/Q&A"
+  },
+  {
+   "id": "AI-151",
+   "region": "India",
+   "team": "People & Culture",
+   "title": "Adaptive candidate assessment",
+   "stage": "Idea",
+   "description": "Personalised adaptive assessments, built from the CV and JD, replace the written assignment.",
+   "family": "Recruitment",
+   "scoping": "Scoped a lot",
+   "country": "India",
+   "programType": "Internal",
+   "sources": [
+    "S28",
+    "S48"
+   ],
+   "aiType": "Data QA/Analysis"
+  },
+  {
+   "id": "AI-152",
+   "region": "India",
+   "team": "People & Culture",
+   "title": "CV sorting by likely fit",
+   "stage": "Idea",
+   "description": "Score incoming CVs against interview success, shortlists and job performance to beat Workable matching. A Workable-integrated sorter was tried and dropped.",
+   "family": "Recruitment",
+   "scoping": "Scoped a lot",
+   "country": "India",
+   "programType": "Internal",
+   "sources": [
+    "S28",
+    "S30",
+    "S48",
+    "S51"
+   ],
+   "aiType": "Data QA/Analysis"
+  },
+  {
+   "id": "AI-153",
+   "region": "India",
+   "team": "People & Culture",
+   "title": "Interview evaluation notes",
+   "stage": "Idea",
+   "description": "Capture and synthesise phone and panel interview notes to a template.",
+   "family": "Recruitment",
+   "scoping": "Scoped a little",
+   "country": "India",
+   "programType": "Internal",
+   "sources": [
+    "S33",
+    "S34",
+    "S35",
+    "S51"
+   ],
+   "aiType": "Data QA/Analysis"
+  },
+  {
+   "id": "AI-154",
+   "region": "India",
+   "team": "People & Culture",
+   "title": "Interview question generator",
+   "stage": "Idea",
+   "description": "Claude Project suggests phone, panel and final interview questions from the JD and Global P&C guidelines.",
+   "family": "Recruitment",
+   "scoping": "Scoped a lot",
+   "country": "India",
+   "programType": "Internal",
+   "sources": [
+    "S28",
+    "S33",
+    "S34",
+    "S35",
+    "S48",
+    "S51"
+   ],
+   "aiType": "Document Drafting"
+  },
+  {
+   "id": "AI-155",
+   "region": "India",
+   "team": "People & Culture",
+   "title": "JD improver",
+   "stage": "Idea",
+   "description": "Claude rewrites hiring managers' JDs to Global P&C guidelines, using past JD changes, with edits highlighted for approval.",
+   "family": "Recruitment",
+   "scoping": "Scoped a little",
+   "country": "India",
+   "programType": "Internal",
+   "sources": [
+    "S28",
+    "S33",
+    "S34",
+    "S35",
+    "S51"
+   ],
+   "aiType": "Data QA/Analysis"
+  },
+  {
+   "id": "AI-156",
+   "region": "India",
+   "team": "People & Culture",
+   "title": "Recruiter bias prompts",
+   "stage": "Idea",
+   "description": "Remind recruiters of their own decision patterns while moving CVs forward.",
+   "family": "Recruitment",
+   "scoping": "Scoped a little",
+   "country": "India",
+   "programType": "Internal",
+   "sources": [
+    "S28",
+    "S30"
+   ],
+   "aiType": "Data QA/Analysis"
+  },
+  {
+   "id": "AI-157",
+   "region": "India",
+   "team": "People & Culture",
+   "title": "Timed assignment portal",
+   "stage": "Idea",
+   "description": "Portal hosting timed written assignments with unique codes and timers that do not reset.",
+   "family": "Recruitment",
+   "scoping": "Scoped a little",
+   "country": "India",
+   "programType": "Internal",
+   "sources": [
+    "S33",
+    "S34",
+    "S35",
+    "S51"
+   ],
+   "aiType": "Workflow/Process Automation"
+  },
+  {
+   "id": "AI-158",
+   "region": "India",
+   "team": "People & Culture",
+   "title": "Predicting staff disengagement and attrition risk",
+   "stage": "Idea",
+   "description": "Flag staff at risk of low motivation or leaving; later scoping found attrition events too rare to model.",
+   "family": "Staff wellbeing",
+   "scoping": "Scoped a little",
+   "country": "India",
+   "programType": "Internal",
+   "sources": [
+    "S28",
+    "S35"
+   ],
+   "aiType": "Data QA/Analysis"
+  },
+  {
+   "id": "AI-159",
+   "region": "India",
+   "team": "Internal program",
+   "title": "ISW RFP builder",
+   "stage": "Idea",
+   "description": "Claude Project that helps staff write RFPs.",
+   "family": "Procurement",
+   "scoping": "Idea",
+   "country": "India",
+   "programType": "Internal",
+   "sources": [
+    "S26",
+    "S34",
+    "S35"
+   ],
+   "aiType": "Data QA/Analysis"
+  },
+  {
+   "id": "AI-160",
+   "region": "India",
+   "team": "Internal program",
+   "title": "ISW bid evaluation project",
+   "stage": "Idea",
+   "description": "Claude Project that helps staff run bid evaluations.",
+   "family": "Procurement",
+   "scoping": "Idea",
+   "country": "India",
+   "programType": "Internal",
+   "sources": [
+    "S26",
+    "S34",
+    "S35"
+   ],
+   "aiType": "Data QA/Analysis"
+  },
+  {
+   "id": "AI-161",
+   "region": "India",
+   "team": "Internal program",
+   "title": "ISW document repository with AI tagging and search",
+   "stage": "Idea",
+   "description": "AI tags documents and enables natural-language search to cut duplicates.",
+   "family": "Programme knowledge tools",
+   "scoping": "Scoped a little",
+   "country": "India",
+   "programType": "Internal",
+   "sources": [
+    "S26",
+    "S34",
+    "S35",
+    "S51"
+   ],
+   "aiType": "Knowledge Assistant/Search"
+  },
+  {
+   "id": "AI-162",
+   "region": "India",
+   "team": "Internal program",
+   "title": "Nutri-Nexus webinar tracker",
+   "stage": "Idea",
+   "description": "Engine that pushes relevant health and nutrition opportunities to the team on Slack.",
+   "family": "Programme knowledge tools",
+   "scoping": "Scoped a little",
+   "country": "India",
+   "programType": "Internal",
+   "sources": [
+    "S26",
+    "S33",
+    "S34",
+    "S35",
+    "S51"
+   ],
+   "aiType": "Workflow/Process Automation"
+  },
+  {
+   "id": "AI-163",
+   "region": "India",
+   "team": "Internal program",
+   "title": "Research newsletters on waterborne disease and chlorination",
+   "stage": "Idea",
+   "description": "AI-compiled newsletters of new research on waterborne disease and chlorination (parked).",
+   "family": "Programme knowledge tools",
+   "scoping": "Scoped a little",
+   "country": "India",
+   "programType": "Internal",
+   "sources": [
+    "S26",
+    "S34",
+    "S35",
+    "S51"
+   ],
+   "aiType": "Document Drafting"
+  },
+  {
+   "id": "AI-164",
+   "region": "India",
+   "team": "Internal program",
+   "title": "Technical writing support",
+   "stage": "Idea",
+   "description": "Technical writing project; scope not defined.",
+   "family": "Programme knowledge tools",
+   "scoping": "Idea",
+   "country": "India",
+   "programType": "Internal",
+   "sources": [
+    "S34"
+   ],
+   "aiType": "Document Drafting"
+  },
+  {
+   "id": "AI-165",
+   "region": "Africa",
+   "team": "Communications",
+   "title": "Branded PPT generator",
+   "stage": "Idea",
+   "description": "Claude Code turns reports and notes into on-brand PowerPoint decks.",
+   "family": "Comms content",
+   "scoping": "Scoped a little",
+   "country": "",
+   "programType": "Internal",
+   "sources": [
+    "S06"
+   ],
+   "aiType": "Document Drafting"
+  },
+  {
+   "id": "AI-166",
+   "region": "Africa",
+   "team": "Communications",
+   "title": "Impact stories from field notes",
+   "stage": "Idea",
+   "description": "Draft donor and social impact stories from field notes after pseudonymising them.",
+   "family": "Comms content",
+   "scoping": "Scoped a little",
+   "country": "",
+   "programType": "Internal",
+   "sources": [
+    "S06",
+    "S07"
+   ],
+   "aiType": "Document Drafting"
+  },
+  {
+   "id": "AI-167",
+   "region": "Africa",
+   "team": "Communications",
+   "title": "Social media content calendar",
+   "stage": "Idea",
+   "description": "Plan and draft social posts aligned to programme milestones and health days.",
+   "family": "Comms content",
+   "scoping": "Scoped a little",
+   "country": "",
+   "programType": "Internal",
+   "sources": [
+    "S06"
+   ],
+   "aiType": "Document Drafting"
+  },
+  {
+   "id": "AI-168",
+   "region": "Africa",
+   "team": "Grants and Budget",
+   "title": "Budget monitoring report commentary",
+   "stage": "Idea",
+   "description": "Draft narrative commentary for monthly Budget Monitoring Reports.",
+   "family": "Finance automation",
+   "scoping": "Scoped a little",
+   "country": "",
+   "programType": "Internal",
+   "sources": [
+    "S04",
+    "S06",
+    "S07"
+   ],
+   "aiType": "Document Drafting"
+  },
+  {
+   "id": "AI-169",
+   "region": "Africa",
+   "team": "Grants and Budget",
+   "title": "Budget revision commentary",
+   "stage": "Idea",
+   "description": "Summarise material changes between approved and proposed budgets.",
+   "family": "Finance automation",
+   "scoping": "Scoped a little",
+   "country": "",
+   "programType": "Internal",
+   "sources": [
+    "S04",
+    "S06",
+    "S07"
+   ],
+   "aiType": "Document Drafting"
+  },
+  {
+   "id": "AI-170",
+   "region": "Africa",
+   "team": "Grants and Budget",
+   "title": "Procurement budget-impact review",
+   "stage": "Idea",
+   "description": "Assess a procurement request against budgets and current BMRs.",
+   "family": "Finance automation",
+   "scoping": "Scoped a little",
+   "country": "",
+   "programType": "Internal",
+   "sources": [
+    "S04",
+    "S06"
+   ],
+   "aiType": "Data QA/Analysis"
+  },
+  {
+   "id": "AI-171",
+   "region": "Africa",
+   "team": "Grants and Budget",
+   "title": "Staff billing code updates",
+   "stage": "Idea",
+   "description": "Push billing-code changes to staff automatically or through a shared lookup.",
+   "family": "Finance automation",
+   "scoping": "Scoped a little",
+   "country": "",
+   "programType": "Internal",
+   "sources": [
+    "S04",
+    "S06"
+   ],
+   "aiType": "Workflow/Process Automation"
+  },
+  {
+   "id": "AI-172",
+   "region": "Africa",
+   "team": "Grants and Budget",
+   "title": "Timesheet vs TAR review",
+   "stage": "Idea",
+   "description": "Python check of staff timesheets against TARs to catch mis-billing to funders.",
+   "family": "Finance automation",
+   "scoping": "Scoped a little",
+   "country": "",
+   "programType": "Internal",
+   "sources": [
+    "S04",
+    "S06"
+   ],
+   "aiType": "Data QA/Analysis"
+  },
+  {
+   "id": "AI-173",
+   "region": "Africa",
+   "team": "Internal Audit",
+   "title": "Audit finding trend analysis",
+   "stage": "Idea",
+   "description": "Analyse past audit reports for recurring and systemic findings.",
+   "family": "Audit",
+   "scoping": "Scoped a little",
+   "country": "Kenya, Uganda, Malawi",
+   "programType": "Internal",
+   "sources": [
+    "S05",
+    "S06"
+   ],
+   "aiType": "Data QA/Analysis"
+  },
+  {
+   "id": "AI-174",
+   "region": "Africa",
+   "team": "Internal Audit",
+   "title": "Audit finding validation",
+   "stage": "Idea",
+   "description": "Claude reviews draft findings for materiality and sharpens recommendations.",
+   "family": "Audit",
+   "scoping": "Scoped a little",
+   "country": "Nigeria, Liberia, Cameroon, Ivory Coast",
+   "programType": "Internal",
+   "sources": [
+    "S05",
+    "S06",
+    "S07"
+   ],
+   "aiType": "Document Drafting"
+  },
+  {
+   "id": "AI-175",
+   "region": "Africa",
+   "team": "Internal Audit",
+   "title": "Audit report generator",
+   "stage": "Idea",
+   "description": "Claude Project turns fieldwork notes into standard audit reports; drafting time fell 83%.",
+   "family": "Audit",
+   "scoping": "Scoped a little",
+   "country": "",
+   "programType": "Internal",
+   "sources": [
+    "S05",
+    "S06",
+    "S07",
+    "S43"
+   ],
+   "aiType": "Document Drafting"
+  },
+  {
+   "id": "AI-176",
+   "region": "Africa",
+   "team": "Internal Audit",
+   "title": "Compliance review of contracts, SOPs and policies",
+   "stage": "Idea",
+   "description": "Check contracts, SOPs and policies against a compliance checklist and market practice.",
+   "family": "Audit",
+   "scoping": "Scoped a little",
+   "country": "",
+   "programType": "Internal",
+   "sources": [
+    "S06"
+   ],
+   "aiType": "Data QA/Analysis"
+  },
+  {
+   "id": "AI-177",
+   "region": "Africa",
+   "team": "Internal Audit",
+   "title": "Cross-system anomaly detection for audit",
+   "stage": "Idea",
+   "description": "Join Process Maker, Sage Intacct and BambooHR exports and flag anomalies.",
+   "family": "Audit",
+   "scoping": "Scoped a little",
+   "country": "Nigeria, Liberia, Cameroon, Ivory Coast",
+   "programType": "Internal",
+   "sources": [
+    "S05",
+    "S06",
+    "S07"
+   ],
+   "aiType": "Data QA/Analysis"
+  },
+  {
+   "id": "AI-178",
+   "region": "Africa",
+   "team": "MLE",
+   "title": "AI features in internal apps",
+   "stage": "Idea",
+   "description": "In-app chat and summaries inside internal tools such as the MLE Inventory Tool.",
+   "family": "Dashboards and data access",
+   "scoping": "Scoped a little",
+   "country": "",
+   "programType": "Internal",
+   "sources": [
+    "S02",
+    "S06"
+   ],
+   "aiType": "Data QA/Analysis"
+  },
+  {
+   "id": "AI-179",
+   "region": "Africa",
+   "team": "MLE",
+   "title": "Pattern detection and exploratory analysis of programme data",
+   "stage": "Idea",
+   "description": "Automate routine and exploratory analysis of programme data: summarise datasets, flag anomalies, find patterns and draft standard reports.",
+   "family": "Data quality and analysis",
+   "scoping": "Scoped a little",
+   "country": "Nigeria",
+   "programType": "Internal",
+   "sources": [
+    "S01",
+    "S02",
+    "S06",
+    "S08",
+    "S09"
+   ],
+   "aiType": "Document Drafting"
+  },
+  {
+   "id": "AI-180",
+   "region": "Africa",
+   "team": "MLE",
+   "title": "Automated factsheet generation",
+   "stage": "Idea",
+   "description": "Turn Excel analysis outputs into standard programme and donor factsheets.",
+   "family": "Reporting automation",
+   "scoping": "Scoped a little",
+   "country": "",
+   "programType": "Internal",
+   "sources": [
+    "S02",
+    "S06"
+   ],
+   "aiType": "Workflow/Process Automation"
+  },
+  {
+   "id": "AI-181",
+   "region": "Africa",
+   "team": "MLE",
+   "title": "Periodic and ad-hoc report drafting (MLE)",
+   "stage": "Idea",
+   "description": "Draft programme performance reports from Excel outputs into Word and PowerPoint templates.",
+   "family": "Reporting automation",
+   "scoping": "Scoped a little",
+   "country": "",
+   "programType": "Internal",
+   "sources": [
+    "S02",
+    "S06"
+   ],
+   "aiType": "Document Drafting"
+  },
+  {
+   "id": "AI-182",
+   "region": "Africa",
+   "team": "MLE",
+   "title": "Image quality checker for field data",
+   "stage": "Idea",
+   "description": "Detect blurry or wrong images in SurveyCTO uploads so enumerators retake them on the spot.",
+   "family": "Survey quality",
+   "scoping": "Scoped a little",
+   "country": "",
+   "programType": "Internal",
+   "sources": [
+    "S02",
+    "S06"
+   ],
+   "aiType": "Data QA/Analysis"
+  },
+  {
+   "id": "AI-183",
+   "region": "Africa",
+   "team": "MLE",
+   "title": "Survey digitisation agent (Word to SurveyCTO)",
+   "stage": "Idea",
+   "description": "Agent converts and translates Word surveys into deployable SurveyCTO forms.",
+   "family": "Survey quality",
+   "scoping": "Scoped a little",
+   "country": "",
+   "programType": "Internal",
+   "sources": [
+    "S02",
+    "S06",
+    "S07",
+    "S08",
+    "S09",
+    "S40"
+   ],
+   "aiType": "Workflow/Process Automation"
+  },
+  {
+   "id": "AI-184",
+   "region": "Africa",
+   "team": "MLE",
+   "title": "Survey logic testing agent",
+   "stage": "Idea",
+   "description": "Agent tests XLSForm skip logic and constraints, flags errors and simulates responses.",
+   "family": "Survey quality",
+   "scoping": "Scoped a little",
+   "country": "",
+   "programType": "Internal",
+   "sources": [
+    "S02",
+    "S06",
+    "S07"
+   ],
+   "aiType": "Data QA/Analysis"
+  },
+  {
+   "id": "AI-185",
+   "region": "Africa",
+   "team": "Operations",
+   "title": "AI contract management",
+   "stage": "Idea",
+   "description": "Review vendor contracts against standards, flag punitive clauses and send renewal alerts.",
+   "family": "Contract and agreement tracking",
+   "scoping": "Scoped a little",
+   "country": "",
+   "programType": "Internal",
+   "sources": [
+    "S03",
+    "S06",
+    "S07"
+   ],
+   "aiType": "Automated Comms/Alerts"
+  },
+  {
+   "id": "AI-186",
+   "region": "Africa",
+   "team": "Operations",
+   "title": "Fleet maintenance prediction",
+   "stage": "Idea",
+   "description": "Analyse vehicle and motorbike logs to predict service needs and schedule maintenance.",
+   "family": "Device O&M",
+   "scoping": "Scoped a little",
+   "country": "",
+   "programType": "Internal",
+   "sources": [
+    "S03",
+    "S06",
+    "S07"
+   ],
+   "aiType": "Data QA/Analysis"
+  },
+  {
+   "id": "AI-187",
+   "region": "Africa",
+   "team": "Operations",
+   "title": "Internal policy and SOP Q&A assistant",
+   "stage": "Idea",
+   "description": "Claude Project of approved policies answers staff questions with citations.",
+   "family": "Policy Q&A assistants",
+   "scoping": "Scoped a little",
+   "country": "",
+   "programType": "Internal",
+   "sources": [
+    "S07"
+   ],
+   "aiType": "Chatbot/Q&A"
+  },
+  {
+   "id": "AI-188",
+   "region": "Africa",
+   "team": "Operations",
+   "title": "Procurement bid evaluation",
+   "stage": "Idea",
+   "description": "Score tender submissions against fixed criteria and produce audit-ready evaluation reports.",
+   "family": "Procurement",
+   "scoping": "Scoped a little",
+   "country": "",
+   "programType": "Internal",
+   "sources": [
+    "S03",
+    "S06",
+    "S07"
+   ],
+   "aiType": "Data QA/Analysis"
+  },
+  {
+   "id": "AI-189",
+   "region": "Africa",
+   "team": "Operations",
+   "title": "Supplier relationship scoring",
+   "stage": "Idea",
+   "description": "Score suppliers on fulfilment and responsiveness to guide renewals and prequalification.",
+   "family": "Procurement",
+   "scoping": "Scoped a little",
+   "country": "Kenya",
+   "programType": "Internal",
+   "sources": [
+    "S03",
+    "S06"
+   ],
+   "aiType": "Data QA/Analysis"
+  },
+  {
+   "id": "AI-190",
+   "region": "Africa",
+   "team": "Operations",
+   "title": "Flight fare benchmarking",
+   "stage": "Idea",
+   "description": "Compare agent-quoted fares with market rates and flag overpricing.",
+   "family": "Travel",
+   "scoping": "Scoped a little",
+   "country": "",
+   "programType": "Internal",
+   "sources": [
+    "S03",
+    "S06"
+   ],
+   "aiType": "Data QA/Analysis"
+  },
+  {
+   "id": "AI-191",
+   "region": "Africa",
+   "team": "People & Culture",
+   "title": "Compensation benchmarking and pay bands",
+   "stage": "Idea",
+   "description": "Analyse benchmark reports to build pay bands and model staff moves and budget impact.",
+   "family": "Compensation",
+   "scoping": "Scoped a little",
+   "country": "",
+   "programType": "Internal",
+   "sources": [
+    "S06"
+   ],
+   "aiType": "Data QA/Analysis"
+  },
+  {
+   "id": "AI-192",
+   "region": "Africa",
+   "team": "People & Culture",
+   "title": "Onboarding pack generator",
+   "stage": "Idea",
+   "description": "Generate role-specific onboarding checklists, welcome packs and training schedules.",
+   "family": "Onboarding",
+   "scoping": "Scoped a little",
+   "country": "",
+   "programType": "Internal",
+   "sources": [
+    "S06"
+   ],
+   "aiType": "Training/Enablement"
+  },
+  {
+   "id": "AI-193",
+   "region": "Africa",
+   "team": "People & Culture",
+   "title": "Interview toolkit and post-interview reports",
+   "stage": "Idea",
+   "description": "Question banks, localised case studies with rubrics, and post-interview reports.",
+   "family": "Recruitment",
+   "scoping": "Scoped a little",
+   "country": "",
+   "programType": "Internal",
+   "sources": [
+    "S06"
+   ],
+   "aiType": "Data QA/Analysis"
+  },
+  {
+   "id": "AI-194",
+   "region": "Africa",
+   "team": "People & Culture",
+   "title": "Recruitment screening and evidence extraction",
+   "stage": "Idea",
+   "description": "Extract evidence from applications against fixed criteria; recruiters screen and decide.",
+   "family": "Recruitment",
+   "scoping": "Scoped a little",
+   "country": "",
+   "programType": "Internal",
+   "sources": [
+    "S06",
+    "S07"
+   ],
+   "aiType": "Data QA/Analysis"
+  },
+  {
+   "id": "AI-195",
+   "region": "Africa",
+   "team": "People & Culture",
+   "title": "HR risk scenario analysis",
+   "stage": "Idea",
+   "description": "Surface legal, reputational and operational risks of an HR decision or scenario.",
+   "family": "Staff wellbeing",
+   "scoping": "Scoped a little",
+   "country": "",
+   "programType": "Internal",
+   "sources": [
+    "S06"
+   ],
+   "aiType": "Data QA/Analysis"
+  },
+  {
+   "id": "AI-196",
+   "region": "Africa",
+   "team": "People & Culture",
+   "title": "Performance review and learning-needs analysis",
+   "stage": "Idea",
+   "description": "Analyse performance reviews for patterns and learning needs.",
+   "family": "Staff wellbeing",
+   "scoping": "Scoped a little",
+   "country": "",
+   "programType": "Internal",
+   "sources": [
+    "S06"
+   ],
+   "aiType": "Training/Enablement"
+  },
+  {
+   "id": "AI-197",
+   "region": "Africa",
+   "team": "Regional Planning",
+   "title": "Regional newsletter first drafts",
+   "stage": "Idea",
+   "description": "Claude Project turns country submissions into a first draft of the quarterly regional newsletter.",
+   "family": "Comms content",
+   "scoping": "Scoped a little",
+   "country": "",
+   "programType": "Internal",
+   "sources": [
+    "S06"
+   ],
+   "aiType": "Document Drafting"
+  },
+  {
+   "id": "AI-198",
+   "region": "Global",
+   "team": "Accelerator / New Program Development",
+   "title": "AI fundraising and donor prep (NPD)",
+   "stage": "Idea",
+   "description": "Draft donor briefs, pitch materials and meeting prep from templates and project context.",
+   "family": "Comms content",
+   "scoping": "Scoped a little",
+   "country": "",
+   "programType": "Internal",
+   "sources": [
+    "S08",
+    "S09",
+    "S39"
+   ],
+   "aiType": "Document Drafting"
+  },
+  {
+   "id": "AI-199",
+   "region": "Global",
+   "team": "Accelerator / New Program Development",
+   "title": "Anticipatory, better-targeted programmes",
+   "stage": "Idea",
+   "description": "Use forecasts to act ahead of rising disease burden and match packages to households.",
+   "family": "Demand and targeting",
+   "scoping": "Scoped a little",
+   "country": "",
+   "programType": "Internal",
+   "sources": [
+    "S01"
+   ],
+   "aiType": "Data QA/Analysis"
+  },
+  {
+   "id": "AI-200",
+   "region": "Global",
+   "team": "Accelerator / New Program Development",
+   "title": "AI-assisted evidence review with verification",
+   "stage": "Idea",
+   "description": "Pipeline for literature discovery, screening and extraction with a verification layer.",
+   "family": "Evidence review",
+   "scoping": "Scoped a little",
+   "country": "",
+   "programType": "Internal",
+   "sources": [
+    "S01",
+    "S08",
+    "S09",
+    "S39"
+   ],
+   "aiType": "Knowledge Assistant/Search"
+  },
+  {
+   "id": "AI-201",
+   "region": "Global",
+   "team": "Accelerator / New Program Development",
+   "title": "Cross-organisation agent exchange",
+   "stage": "Idea",
+   "description": "Open question: a platform where agents from different organisations share findings.",
+   "family": "Evidence review",
+   "scoping": "Idea",
+   "country": "",
+   "programType": "Internal",
+   "sources": [
+    "S01"
+   ],
+   "aiType": "Data QA/Analysis"
+  },
+  {
+   "id": "AI-202",
+   "region": "Global",
+   "team": "Accelerator / New Program Development",
+   "title": "Literature scanning and sourcing agents",
+   "stage": "Idea",
+   "description": "Scheduled agents scan research and grey literature and flag when parked ideas deserve another look.",
+   "family": "Evidence review",
+   "scoping": "Scoped a little",
+   "country": "",
+   "programType": "Internal",
+   "sources": [
+    "S01",
+    "S08",
+    "S09",
+    "S39"
+   ],
+   "aiType": "Knowledge Assistant/Search"
+  },
+  {
+   "id": "AI-203",
+   "region": "Global",
+   "team": "Accelerator / New Program Development",
+   "title": "NPD pipeline knowledge agent",
+   "stage": "Idea",
+   "description": "A librarian-style agent lets non-NPD staff query pipeline status, stage and evidence.",
+   "family": "Evidence review",
+   "scoping": "Scoped a little",
+   "country": "",
+   "programType": "Internal",
+   "sources": [
+    "S08",
+    "S09",
+    "S39"
+   ],
+   "aiType": "Knowledge Assistant/Search"
+  },
+  {
+   "id": "AI-204",
+   "region": "Global",
+   "team": "Accelerator / New Program Development",
+   "title": "Project context distillation for late-stage NPD",
+   "stage": "Idea",
+   "description": "Context engine summarises growing project documents so generalists can query them.",
+   "family": "Evidence review",
+   "scoping": "Scoped a little",
+   "country": "",
+   "programType": "Internal",
+   "sources": [
+    "S08",
+    "S09",
+    "S39"
+   ],
+   "aiType": "Data QA/Analysis"
+  },
+  {
+   "id": "AI-205",
+   "region": "Global",
+   "team": "Accelerator / New Program Development",
+   "title": "Red teaming of NPD deliverables",
+   "stage": "Idea",
+   "description": "Adversarial reviewer challenges Stage 3 outputs for risks, biases and gaps.",
+   "family": "Evidence review",
+   "scoping": "Scoped a little",
+   "country": "",
+   "programType": "Internal",
+   "sources": [
+    "S08",
+    "S09",
+    "S39"
+   ],
+   "aiType": "Data QA/Analysis"
+  },
+  {
+   "id": "AI-206",
+   "region": "Global",
+   "team": "Accelerator / New Program Development",
+   "title": "Scoping and stakeholder intelligence tools",
+   "stage": "Idea",
+   "description": "Research-assistant tools for Stage 3 scoping: learning agenda gaps, expert identification.",
+   "family": "Evidence review",
+   "scoping": "Scoped a little",
+   "country": "",
+   "programType": "Internal",
+   "sources": [
+    "S08",
+    "S09",
+    "S39"
+   ],
+   "aiType": "Chatbot/Q&A"
+  },
+  {
+   "id": "AI-207",
+   "region": "Global",
+   "team": "Accelerator / New Program Development",
+   "title": "Shared Claude Skills architecture for NPD",
+   "stage": "Idea",
+   "description": "Shared GitHub repo of Claude skills organised by Accelerator stage, with version control.",
+   "family": "Evidence review",
+   "scoping": "Scoped a little",
+   "country": "",
+   "programType": "Internal",
+   "sources": [
+    "S08",
+    "S09",
+    "S39"
+   ],
+   "aiType": "Data QA/Analysis"
+  },
+  {
+   "id": "AI-208",
+   "region": "Global",
+   "team": "Cost effectiveness",
+   "title": "CEA error checking and model spot-checks",
+   "stage": "Idea",
+   "description": "Ingest a CEA spreadsheet, flag orphaned inputs and unused cells, and spot-check logic.",
+   "family": "Cost-effectiveness tools",
+   "scoping": "Scoped a little",
+   "country": "",
+   "programType": "Internal",
+   "sources": [
+    "S08",
+    "S09",
+    "S40"
+   ],
+   "aiType": "Data QA/Analysis"
+  },
+  {
+   "id": "AI-209",
+   "region": "Global",
+   "team": "Cost effectiveness",
+   "title": "Forecasting cost-effectiveness model inputs",
+   "stage": "Idea",
+   "description": "Project how population, disease burden and cost inputs will change.",
+   "family": "Cost-effectiveness tools",
+   "scoping": "Scoped a little",
+   "country": "",
+   "programType": "Internal",
+   "sources": [
+    "S01"
+   ],
+   "aiType": "Data QA/Analysis"
+  },
+  {
+   "id": "AI-210",
+   "region": "Global",
+   "team": "Cost effectiveness",
+   "title": "Open CE models to staff in a sandbox",
+   "stage": "Idea",
+   "description": "Staff ask plain-language questions of CE models and test assumptions in a sandbox.",
+   "family": "Cost-effectiveness tools",
+   "scoping": "Scoped a little",
+   "country": "",
+   "programType": "Internal",
+   "sources": [
+    "S01"
+   ],
+   "aiType": "Data QA/Analysis"
+  },
+  {
+   "id": "AI-211",
+   "region": "Global",
+   "team": "MLE",
+   "title": "Natural-language data query assistant",
+   "stage": "Idea",
+   "description": "Non-technical staff query programme statistics in plain language over a unified data layer.",
+   "family": "Dashboards and data access",
+   "scoping": "Scoped a little",
+   "country": "",
+   "programType": "Internal",
+   "sources": [
+    "S08",
+    "S09",
+    "S40"
+   ],
+   "aiType": "Chatbot/Q&A"
+  },
+  {
+   "id": "AI-212",
+   "region": "Global",
+   "team": "MLE",
+   "title": "AI red teaming and QA of MLE outputs",
+   "stage": "Idea",
+   "description": "Review do-files, scripts and reports for logic errors, inconsistencies and method issues.",
+   "family": "Data quality and analysis",
+   "scoping": "Scoped a little",
+   "country": "",
+   "programType": "Internal",
+   "sources": [
+    "S08",
+    "S09",
+    "S40"
+   ],
+   "aiType": "Data QA/Analysis"
+  },
+  {
+   "id": "AI-213",
+   "region": "Global",
+   "team": "MLE",
+   "title": "Care pathway and health systems modelling",
+   "stage": "Idea",
+   "description": "Map the current care pathway, overlay an intervention and trace ripple effects; KMC as first test.",
+   "family": "Study design",
+   "scoping": "Scoped a little",
+   "country": "",
+   "programType": "Internal",
+   "sources": [
+    "S01"
+   ],
+   "aiType": "Dashboard/Data Viz"
+  },
+  {
+   "id": "AI-214",
+   "region": "Global",
+   "team": "MLE",
+   "title": "MLE design strategy chatbot",
+   "stage": "Idea",
+   "description": "RAG agent over MLE foundational documents that keeps design standards consistent.",
+   "family": "Study design",
+   "scoping": "Scoped a little",
+   "country": "",
+   "programType": "Internal",
+   "sources": [
+    "S08",
+    "S09",
+    "S40"
+   ],
+   "aiType": "Chatbot/Q&A"
+  },
+  {
+   "id": "AI-215",
+   "region": "Global",
+   "team": "MLE",
+   "title": "Study design and sampling plan assistant",
+   "stage": "Idea",
+   "description": "Guided requirements interview that drafts a design memo, sampling plan and power calculation.",
+   "family": "Study design",
+   "scoping": "Scoped a little",
+   "country": "",
+   "programType": "Internal",
+   "sources": [
+    "S01"
+   ],
+   "aiType": "Chatbot/Q&A"
+  },
+  {
+   "id": "AI-216",
+   "region": "Global",
+   "team": "MLE",
+   "title": "Community feedback analysis at service points",
+   "stage": "Idea",
+   "description": "Analyse opt-in feedback from service points for sentiment and problems, and route flags to programme teams.",
+   "family": "Survey quality",
+   "scoping": "Scoped a little",
+   "country": "",
+   "programType": "Internal",
+   "sources": [
+    "S01"
+   ],
+   "aiType": "Data QA/Analysis"
+  },
+  {
+   "id": "AI-217",
+   "region": "Global",
+   "team": "MLE",
+   "title": "Field guidance on sampling changes",
+   "stage": "Idea",
+   "description": "Apply pre-agreed replacement rules, log decisions and monitor response rates and power during fieldwork.",
+   "family": "Survey quality",
+   "scoping": "Scoped a little",
+   "country": "",
+   "programType": "Internal",
+   "sources": [
+    "S01"
+   ],
+   "aiType": "Data QA/Analysis"
+  },
+  {
+   "id": "AI-218",
+   "region": "Global",
+   "team": "MLE",
+   "title": "Real-time qualitative coach during fieldwork",
+   "stage": "Idea",
+   "description": "Transcribe and code KIIs and FGDs daily against the codebook so teams can adjust during fieldwork.",
+   "family": "Survey quality",
+   "scoping": "Scoped a little",
+   "country": "",
+   "programType": "Internal",
+   "sources": [
+    "S01"
+   ],
+   "aiType": "Data QA/Analysis"
+  },
+  {
+   "id": "AI-219",
+   "region": "Global",
+   "team": "MLE",
+   "title": "Survey open-ended response coding",
+   "stage": "Idea",
+   "description": "LLM codes open-ended responses into existing code frames, with human review of edge cases.",
+   "family": "Survey quality",
+   "scoping": "Scoped a little",
+   "country": "",
+   "programType": "Internal",
+   "sources": [
+    "S08",
+    "S09",
+    "S40"
+   ],
+   "aiType": "Data QA/Analysis"
+  },
+  {
+   "id": "AI-220",
+   "region": "India",
+   "team": "Finance",
+   "title": "MIS reporting copilot",
+   "stage": "Idea",
+   "description": "Copilot for Finance MIS reporting.",
+   "family": "Finance automation",
+   "scoping": "Idea",
+   "country": "India",
+   "programType": "Internal",
+   "sources": [
+    "S51"
+   ],
+   "aiType": "Chatbot/Q&A"
+  },
+  {
+   "id": "AI-221",
+   "region": "India",
+   "team": "MLE",
+   "title": "Transcript translation for formative research",
+   "stage": "Idea",
+   "description": "Translate Hindi and Telugu formative research transcripts into English.",
+   "family": "Data quality and analysis",
+   "scoping": "Idea",
+   "country": "India",
+   "programType": "Internal",
+   "sources": [
+    "S51"
+   ],
+   "aiType": "Knowledge Assistant/Search"
+  }
+ ],
+ "sources": {
+  "S01": {
+   "title": "Copy of Live Ideation Notes: AI in Our Programs (Program Directors)",
+   "url": "https://docs.google.com/document/d/1Lo6t_d4TVCf6BDJrvcuwt-3C-mCtbsbNfn-uQWCJw-Y/edit",
+   "kind": "Ideation notes"
+  },
+  "S02": {
+   "title": "MLE - AI USE CASE TRACKER.xlsx",
+   "url": "https://drive.google.com/file/d/1fsPtbZDE38CsKTG08nVPfwThEm7T2hgW/view",
+   "kind": "Department tracker"
+  },
+  "S03": {
+   "title": "OPERATIONS - AI USE CASE TRACKER.xlsx",
+   "url": "https://drive.google.com/file/d/14vb8wrOma4_tse1nQ09DCE1M9zKhD70f/view",
+   "kind": "Department tracker"
+  },
+  "S04": {
+   "title": "GRANTS & BUDGETS - AI USE CASE TRACKER.xlsx",
+   "url": "https://drive.google.com/file/d/1PBI7hDQ1wMoI6ZLSCX5rjb1gFf1SMgtn/view",
+   "kind": "Department tracker"
+  },
+  "S05": {
+   "title": "INTERNAL AUDIT - AI USE CASE TRACKER.xlsx",
+   "url": "https://drive.google.com/file/d/1wV_og1JKjrSEhqG-N4p3CwDXovC1XI_s/view",
+   "kind": "Department tracker"
+  },
+  "S06": {
+   "title": "EA_Africa_AI_UseCase_Tracker.xlsx",
+   "url": "https://drive.google.com/file/d/1jqeNGEzP4a8ZNidSywBcYtgKAsTpiYOj/view",
+   "kind": "Use case tracker"
+  },
+  "S07": {
+   "title": "EvAc_Africa_AI_Roadmap_and_Prioritisation_Workbook",
+   "url": "https://docs.google.com/spreadsheets/d/1nqtoishaaF0xU8S6u_aUebcafNxiZGM-DukvkqU5BRU/edit",
+   "kind": "Roadmap and prioritisation"
+  },
+  "S08": {
+   "title": "AI Pilot Longlist_Gariyasi",
+   "url": "https://docs.google.com/spreadsheets/d/1e6_9Vrh3eQlf5ElYMgRMQHPnW_y7ptfhx6b8EpwKNSo/edit",
+   "kind": "IDinsight longlist"
+  },
+  "S09": {
+   "title": "Copy of AI Pilot Longlist_Rajab",
+   "url": "https://docs.google.com/spreadsheets/d/12gqCRm2X-gArz4vHTBiYyr3I_4CNvFnIXjUHn_ehqUk/edit",
+   "kind": "IDinsight longlist (copy of S08)"
+  },
+  "S10": {
+   "title": "IDG_UseCase1_IVR_Implementation_Plan",
+   "url": "https://docs.google.com/document/d/1O-HuViSKMe0ZjZLTcS-alZstH5k_E9ZsMgp7eNc76pc/edit",
+   "kind": "Pod implementation plan"
+  },
+  "S11": {
+   "title": "[External] Evidence Action India - AI-ML use cases (Oct 2026)",
+   "url": "https://docs.google.com/document/d/1rGIvYxSIt0lgFX76mEQGBNt9vLB6wc596-kBJLCkbAA/edit",
+   "kind": "Use case brief"
+  },
+  "S12": {
+   "title": "0_PreRead_Prioritization Layer 3",
+   "url": "https://docs.google.com/document/d/1OQ2l2UkhLuNsAHwCe5VHuQWGztdi-Gm4nxW3Ntj-3Vk/edit",
+   "kind": "Prioritisation pre-read"
+  },
+  "S13": {
+   "title": "0_Prioritization_of_Layer_3_AI_Products | Sept 2026 | Final",
+   "url": "https://docs.google.com/presentation/d/16tBIO6c5sMRw2Bw9pT_S6rrUN04nPJuxT4yEqvvmWwE/edit",
+   "kind": "Prioritisation deck"
+  },
+  "S14": {
+   "title": "1_ISW_IFA_Voice_Reporting",
+   "url": "https://docs.google.com/document/d/1WOptyBJTsAk_KMKvf2ojgdWLL4C3bPOnh25AfODlI3w/edit",
+   "kind": "Use case 2-pager"
+  },
+  "S15": {
+   "title": "AI L2-3 Use Case -- Product Worksheet.docx",
+   "url": "https://drive.google.com/file/d/1TGn6nQwtQ9oW6HBUt9i63tRb2iyeMfB3/view",
+   "kind": "Template (no ideas)"
+  },
+  "S16": {
+   "title": "AI Use cases | India [Kimber, Ankur]",
+   "url": "https://docs.google.com/document/d/1NDhY3MgX9bKcsokFEWmyoFSgwiHNWu8rl3M_sQ_Yktk/edit",
+   "kind": "Use case brief"
+  },
+  "S17": {
+   "title": "AI-Powered LMT Performance",
+   "url": "https://docs.google.com/presentation/d/1K1w9vhXkIpxnrsAfgKz31ITEEg1KV65uMErlYVMu3bE/edit",
+   "kind": "Build showcase deck"
+  },
+  "S18": {
+   "title": "Final Rank of Use Cases/Problem Statement",
+   "url": "https://docs.google.com/spreadsheets/d/1dTCeQ9O64J8jmAJsTo5lhIlAC348en4B8moImnXWXI4/edit",
+   "kind": "Ranking sheet"
+  },
+  "S19": {
+   "title": "Finalisation of ISW Kick off presentation -- Pilot Scope & Hypotheses - 2026/11/10 - Notes by Gemini",
+   "url": "https://docs.google.com/document/d/1ImnICizvaaw0aUuYNrzgy1bWmrDffLEJ_9DBm33EEMs/edit",
+   "kind": "Pod meeting notes"
+  },
+  "S20": {
+   "title": "IFA notes - AMB 2.0, training as L3 use case (1 Jul 2026)",
+   "url": "https://docs.google.com/document/d/1oUVO9Kwmd0xNkD45CdzYfafJC1jFztXI_nNRKe-A3zk/edit",
+   "kind": "Meeting notes"
+  },
+  "S21": {
+   "title": "IFA_3_OCR_Schools",
+   "url": "https://docs.google.com/document/d/1T-u32k4uZBReuOCtnB6YWnUGgJdthr4cHeLYbMSCHS4/edit",
+   "kind": "Use case 2-pager"
+  },
+  "S22": {
+   "title": "IFA_4_Stock_Decision_Support",
+   "url": "https://docs.google.com/document/d/1wIN0uo7ceSbfpaGI5oYbBZlU8jBLAkYL5uFINvEfdsY/edit",
+   "kind": "Use case 2-pager"
+  },
+  "S23": {
+   "title": "ISW_3_Decision_Support_Districts_Blocks",
+   "url": "https://docs.google.com/document/d/1bnd8kgaUU3HiUqFlfGhL_yg1R6oZpzyc8SN3uJna-ZI/edit",
+   "kind": "Use case 2-pager"
+  },
+  "S24": {
+   "title": "L3 plan | Q2 2026",
+   "url": "https://docs.google.com/document/d/1DN_qDx-CupW8FX_JY2soRoVTZ3RLoMlrkzuTpDdCxXU/edit",
+   "kind": "Plan"
+  },
+  "S25": {
+   "title": "L3_items_final",
+   "url": "https://docs.google.com/spreadsheets/d/1Uf9oGLzjRWlNt9kkuvzjpy6mI8Uqp8BDnkMwI1hmLCw/edit",
+   "kind": "Idea list"
+  },
+  "S26": {
+   "title": "Layer 3 Use Cases",
+   "url": "https://docs.google.com/spreadsheets/d/1ftFpZrgTu2BieE_OkQ7Koz-gQsZEjxTXPrsgTYdPbm4/edit",
+   "kind": "Scoping sheet"
+  },
+  "S27": {
+   "title": "Layer3_Sprint_Tracker",
+   "url": "https://docs.google.com/spreadsheets/d/1NtbPPI4R1JTt31RAYu_NKDYWayt5vWU5-Lfyp1ACW1s/edit",
+   "kind": "Sprint tracker"
+  },
+  "S28": {
+   "title": "List of all use cases",
+   "url": "https://docs.google.com/spreadsheets/d/1vD40GsFJQmvLF1IKVD3PVx6b142ZhJ5NzBXDpnrTzs4/edit",
+   "kind": "Idea list"
+  },
+  "S29": {
+   "title": "Meeting to Finalize Prioritization of AI High Impact Pilots for India - 2026/09/25 - Notes by Gemini",
+   "url": "https://docs.google.com/document/d/1UugDpL6h5uVWvRFQf_B9VeoVP8VCRTZXSwV1z0D2wR0/edit",
+   "kind": "Meeting notes"
+  },
+  "S30": {
+   "title": "Sarah & Gariyasi discussion of L3 uses",
+   "url": "https://docs.google.com/document/d/1jg35a9J_Rin-hf8iK2_vSNXqsYlZUjI7FtZiUmZySRQ/edit",
+   "kind": "Discussion notes"
+  },
+  "S31": {
+   "title": "Selecting a state for AI Supply Chain Pilot - 2026/10/05 - Notes by Gemini",
+   "url": "https://docs.google.com/document/d/1NucmfE8pElOc9eOB4I47dFGP5e5TkZaMEzNR0Hxlq24/edit",
+   "kind": "Meeting notes"
+  },
+  "S32": {
+   "title": "Z9_deprioritised Use cases",
+   "url": "https://docs.google.com/document/d/15J3YCt1-W_nXvmvwAYrLKLStt8KUq4zAOnEFeNtdVlE/edit",
+   "kind": "Deprioritised list"
+  },
+  "S33": {
+   "title": "L2_cards_final",
+   "url": "https://docs.google.com/spreadsheets/d/1nKx2hkw0WRGvBUPG8CzxdeIWUX-vp0RRUcTibGWVy68/edit",
+   "kind": "L2 project cards"
+  },
+  "S34": {
+   "title": "Layer 2 AI Ideas -- AI Pioneers - Idea_Log.pdf",
+   "url": "https://drive.google.com/file/d/1vBUAuGikZSwd61vrEozGqS7t53zyXVCw/view",
+   "kind": "L2 idea log"
+  },
+  "S35": {
+   "title": "Layer 2 Projects",
+   "url": "https://docs.google.com/spreadsheets/d/1n-vaOFlDT5T82RBfTk8YXHwzOTeiiJTcGsFpETSS16I/edit",
+   "kind": "L2 idea log"
+  },
+  "S36": {
+   "title": "Layer_2_Use_Cases_cleaned_v1",
+   "url": "https://docs.google.com/spreadsheets/d/1tB-DmMpwScEkytp475qqOauQtRz88OnC0VtYDr37iyo/edit",
+   "kind": "L2 idea log (cleaned copy of S35)"
+  },
+  "S37": {
+   "title": "[EXTERNAL] EvAc AI Pilots Partnership Intro Note",
+   "url": "https://docs.google.com/document/d/1yqDMVR-X36Z8NqNY3HS9_i0A5nCMcZoR-QyqJEF6k6U/edit",
+   "kind": "Context (no specific ideas)"
+  },
+  "S38": {
+   "title": "[EXTERNAL] IDinsight x Evidence Action AI Pilots External Kick-Off",
+   "url": "https://docs.google.com/presentation/d/1f5Bdwrs152EOT8FGOCcJfuWwSE53H4uQZtHk7nmisv8/edit",
+   "kind": "Context (no specific ideas)"
+  },
+  "S39": {
+   "title": "IDinsight x Evidence Action Discovery Interview Notes #1",
+   "url": "https://docs.google.com/document/d/1DrkfzLvLez2FW3RmrZN5OhWWIYf9MRBlOLor7ztuZY0/edit",
+   "kind": "Interview notes"
+  },
+  "S40": {
+   "title": "IDinsight x Evidence Action Discovery Interview Notes #2",
+   "url": "https://docs.google.com/document/d/1MJF6_bPxmOOecIVH1-yMkTIO4OEbOW66sW4OGSdUi_s/edit",
+   "kind": "Interview notes"
+  },
+  "S41": {
+   "title": "EvAc AI Pilots Scoping Interview Tracker",
+   "url": "https://docs.google.com/spreadsheets/d/1yBFQQyEs2Jj1jT7RiyO7XdLkGYSRY1uiZAxTt-jNqE4/edit",
+   "kind": "Interview and data request tracker"
+  },
+  "S42": {
+   "title": "[SHARED] Data Fields Feedback",
+   "url": "https://docs.google.com/spreadsheets/d/1qVNz-Ht31XwUYq5ugHZKq3XwZSRqw4vPlHqbzKoNpG4/edit",
+   "kind": "Context (not Evidence Action ideas)"
+  },
+  "S43": {
+   "title": "High-Impact-AI-Use-Case-Definition v2",
+   "url": "https://docs.google.com/document/d/1kQPK7e3vaINAet7R6u38IksE8ErzAVOgC9GnnkyBfLE/edit",
+   "kind": "Definition"
+  },
+  "S44": {
+   "title": "IDinsight x Evidence Action AI Pilots High Level Work Plan",
+   "url": "https://docs.google.com/presentation/d/1SYmuf4zoclHv-TOp-lBHLIuTXv3Q1zDy35YxyVogbKE/edit",
+   "kind": "Context (no specific ideas)"
+  },
+  "S45": {
+   "title": "ISW LMT/TA Dose Check Raw data_Shared with IDI",
+   "url": "https://docs.google.com/spreadsheets/d/13kES0xCgvToHoUDMrpvJy1ee-zq2qsiEO13nTJEzI5I/edit",
+   "kind": "Raw data"
+  },
+  "S46": {
+   "title": "Rajasthan IFA Supply Chain and Reporting Flow 2023.pptx",
+   "url": "https://drive.google.com/file/d/1mERYiIVR6uG_lsYHQXjUxuIJnAzBt-hk/view",
+   "kind": "Context (supply chain flow map, no ideas)"
+  },
+  "S47": {
+   "title": "Uttarakhand IFA Supply Chain and Reporting Flow 2023.pptx",
+   "url": "https://drive.google.com/file/d/1eSf_hMYaz_u0K-kFrzMiP499ZkNzodxU/view",
+   "kind": "Context (supply chain flow map, no ideas)"
+  },
+  "S48": {
+   "title": "[Internal] AI Evidence Action India 2_Nov 2025.pptx",
+   "url": "https://drive.google.com/file/d/1j1jnFtb6koYmbuTgZTc2979mqWtUYHQL/view",
+   "kind": "Strategy deck"
+  },
+  "S49": {
+   "title": "EAII_AI_Strategy_SLT_June2026.pptx",
+   "url": "https://drive.google.com/file/d/1xj8YYBrPOXgOqd8HizJEJcyjx8HUOGht/view",
+   "kind": "Strategy deck"
+  },
+  "S50": {
+   "title": "EAII_AI_Workplan_2026.docx",
+   "url": "https://drive.google.com/file/d/10uhri7K1mq_aPGR7T5hGdqI7NUcpuu2D/view",
+   "kind": "Workplan"
+  },
+  "S51": {
+   "title": "SLT-XLT - AI EAII - Q2-3.pptx",
+   "url": "https://drive.google.com/file/d/15VrFFnIgW8IOwXzHwvpvotlvVraeG8_0/view",
+   "kind": "Strategy deck"
+  }
+ }
+}

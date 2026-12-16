@@ -1,0 +1,352 @@
+"use client";
+
+import { useEffect, useMemo, useState } from "react";
+import { useRouter } from "next/navigation";
+import { toCsv } from "@/lib/csv";
+import { digestText } from "@/lib/digest";
+import { daysWaiting, effectiveInitiatives, similar, submittedTime } from "@/lib/merge";
+import { RATINGS, REGIONS, STAGES, type Initiative, type Rating, type RequestItem, type Stage, type TrackerData } from "@/lib/types";
+
+type View = "overview" | "board" | "matrix" | "landscape" | "review" | "digest";
+const VIEWS: [View, string][] = [["overview", "Overview"], ["board", "Initiatives"], ["matrix", "Matrix"], ["landscape", "Landscape"], ["review", "Review"], ["digest", "Digest"]];
+const regClass = (r: string) => r.replace("/", "-");
+
+export default function Tracker({ data, signedInAs }: { data: TrackerData; signedInAs?: string }) {
+  const router = useRouter();
+  const [view, setView] = useState<View>("overview");
+  const [openId, setOpenId] = useState<string | null>(null);
+  const items = useMemo(() => effectiveInitiatives(data), [data]);
+  const pending = useMemo(
+    () => data.requests.filter((r) => !data.decisions[r.id]).sort((a, b) => submittedTime(b) - submittedTime(a)),
+    [data],
+  );
+
+  useEffect(() => {
+    const fromHash = () => { const h = location.hash.slice(1) as View; if (VIEWS.some(([v]) => v === h)) setView(h); };
+    fromHash(); window.addEventListener("hashchange", fromHash);
+    return () => window.removeEventListener("hashchange", fromHash);
+  }, []);
+  const go = (v: View) => { setView(v); history.replaceState(null, "", `#${v}`); window.scrollTo({ top: 0 }); };
+
+  async function post(url: string, body: unknown, method = "POST") {
+    const res = await fetch(url, { method, headers: { "Content-Type": "application/json" }, body: method === "DELETE" ? undefined : JSON.stringify(body) });
+    if (!res.ok) throw new Error(((await res.json().catch(() => ({}))) as { error?: string }).error || "Couldn't save");
+    router.refresh();
+  }
+
+  const open = items.find((i) => i.id === openId) || null;
+
+  return (
+    <>
+      <header className="top">
+        <div className="top-inner">
+          <div className="top-row">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img className="logo" src="/horizontal-lockup.png" alt="Evidence Action" />
+            <span className="crumb">AI initiative tracker</span>
+            <div className="who">
+              <a className="close" href="/">Request form</a>
+              {signedInAs && <form method="post" action="/api/auth/logout">{signedInAs}<button className="close" type="submit">Sign out</button></form>}
+            </div>
+          </div>
+          <nav className="tabs" role="tablist" aria-label="Sections">
+            {VIEWS.map(([v, label]) => (
+              <button key={v} className="tab" role="tab" aria-selected={view === v} onClick={() => go(v)}>
+                {label}{v === "review" && pending.length > 0 && <span className="badge">{pending.length}</span>}
+              </button>
+            ))}
+          </nav>
+        </div>
+      </header>
+      <main className="shell">
+        <div className="statusbar" role="status">
+          <span className={data.brainSource === "live" ? "on" : ""}>{data.brainSource === "live" ? "AI Team Brain: live" : `AI Team Brain: saved copy from ${data.asOf}`}</span>
+          <span className={data.storeReady && !data.storeError ? "on" : "off"}>{data.storeError ? "Read only: saved decisions couldn't load, refresh to retry" : data.storeReady ? "Changes are shared with the team" : "Read only: saving not set up"}</span>
+        </div>
+        {view === "overview" && <Overview items={items} pending={pending.length} go={go} />}
+        {view === "board" && <Board items={items} countries={data.categories.country} onOpen={setOpenId} />}
+        {view === "matrix" && <Matrix items={items} onOpen={setOpenId} />}
+        {view === "landscape" && <Landscape items={items} onOpen={setOpenId} />}
+        {view === "digest" && <Digest data={data} items={items} />}
+        {view === "review" && <Review data={data} pending={pending} items={items} post={post} onOpen={setOpenId} />}
+      </main>
+      <div className="foot" aria-hidden="true" />
+      {open && <Drawer item={open} data={data} items={items} onClose={() => setOpenId(null)} onOpen={setOpenId} post={post} />}
+    </>
+  );
+}
+
+function Overview({ items, pending, go }: { items: Initiative[]; pending: number; go: (v: View) => void }) {
+  const by = (s: Stage) => items.filter((i) => i.stage === s).length;
+  const fams = new Map<string, Set<string>>();
+  items.forEach((i) => { if (i.family) { const s = fams.get(i.family) ?? new Set(); s.add(i.region); fams.set(i.family, s); } });
+  const cross = [...fams.values()].filter((s) => s.size > 1).length;
+  const noOwner = items.filter((i) => i.stage !== "Idea" && !i.owner).length;
+  return (
+    <>
+      <p className="eyebrow">All regions</p>
+      <h1>AI initiative <strong>tracker</strong></h1>
+      <p className="lede">Every AI idea and project across India, Africa, Global and US/GRS teams, built on the AI Team Brain sheet and grouped by stage.</p>
+      <h2>Needs attention</h2>
+      <div className="grid">
+        <button className="stat accent" onClick={() => go("review")}><div className="n">{pending}</div><div className="l">requests waiting for review</div><span className="go">Review now →</span></button>
+        <button className="stat" onClick={() => go("landscape")}><div className="n">{cross}</div><div className="l">idea families running in more than one region</div><span className="go">See landscape →</span></button>
+        <button className="stat" onClick={() => go("board")}><div className="n">{noOwner}</div><div className="l">piloting or deployed with no owner</div><span className="go">See initiatives →</span></button>
+      </div>
+      <h2>Where things stand</h2>
+      <div className="grid">
+        <div className="stat"><div className="n">{items.length}</div><div className="l">initiatives in total</div></div>
+        {STAGES.map((s) => <div className="stat" key={s}><div className="n">{by(s)}</div><div className="l"><span className={`dot ${s.toLowerCase()}`} /> {s}</div></div>)}
+      </div>
+    </>
+  );
+}
+
+// Region and stage lists stay fixed: the app maps the sheet's values onto them (e.g. Asia -> India, Pod -> Piloting).
+// Countries come from the Brain's Categories tab, or from the initiatives themselves when it isn't live.
+function Board({ items, countries, onOpen }: { items: Initiative[]; countries?: string[]; onOpen: (id: string) => void }) {
+  const [q, setQ] = useState(""), [region, setRegion] = useState("all"), [family, setFamily] = useState("all"), [country, setCountry] = useState("all");
+  const [limit, setLimit] = useState<Record<string, number>>({});
+  const families = useMemo(() => [...new Set(items.map((i) => i.family).filter(Boolean))].sort(), [items]);
+  const countryList = useMemo(() => countries ?? [...new Set(items.flatMap((i) => i.country.split(/[,;/]/).map((c) => c.trim())).filter(Boolean))].sort(), [countries, items]);
+  const shown = items.filter((i) =>
+    (region === "all" || i.region === region) && (family === "all" || i.family === family) &&
+    (country === "all" || i.country.toLowerCase().includes(country.toLowerCase())) &&
+    (!q || `${i.title} ${i.description} ${i.team} ${i.owner ?? ""}`.toLowerCase().includes(q.toLowerCase())));
+  return (
+    <>
+      <p className="eyebrow">Initiatives</p>
+      <h1>The <strong>board</strong></h1>
+      <div className="toolbar">
+        <input className="input" type="search" placeholder="Search initiatives, teams, owners" value={q} onChange={(e) => setQ(e.target.value)} aria-label="Search" />
+        <select className="select" value={region} onChange={(e) => setRegion(e.target.value)} aria-label="Region">
+          <option value="all">All regions</option>{REGIONS.map((r) => <option key={r}>{r}</option>)}
+        </select>
+        <select className="select" value={family} onChange={(e) => setFamily(e.target.value)} aria-label="Idea family">
+          <option value="all">All idea families</option>{families.map((f) => <option key={f}>{f}</option>)}
+        </select>
+        <select className="select" value={country} onChange={(e) => setCountry(e.target.value)} aria-label="Country">
+          <option value="all">All countries</option>{countryList.map((c) => <option key={c}>{c}</option>)}
+        </select>
+        <span className="count">{shown.length} of {items.length} shown</span>
+      </div>
+      <div className="board">
+        {STAGES.map((s) => {
+          const col = shown.filter((i) => i.stage === s), n = limit[s] ?? 25;
+          return (
+            <section className="col" key={s} aria-label={s}>
+              <div className="col-head"><span className={`dot ${s.toLowerCase()}`} />{s}<span className="col-n">{col.length}</span></div>
+              {col.slice(0, n).map((i) => (
+                <button className="card" key={i.id} onClick={() => onOpen(i.id)}>
+                  <h3>{i.title}</h3>
+                  <div className="meta">{i.team}{i.owner ? ` · ${i.owner}` : ""}</div>
+                  <div className="tags"><span className={`reg ${regClass(i.region)}`}>{i.region}</span>{i.family && <span className="tag">{i.family}</span>}{i.fromRequest && <span className="tag">Request</span>}</div>
+                </button>
+              ))}
+              {col.length > n && <button className="more" onClick={() => setLimit({ ...limit, [s]: n + 25 })}>Show {Math.min(25, col.length - n)} more</button>}
+              {!col.length && <p className="note">Nothing here.</p>}
+            </section>
+          );
+        })}
+      </div>
+    </>
+  );
+}
+
+function Matrix({ items, onOpen }: { items: Initiative[]; onOpen: (id: string) => void }) {
+  const [open, setOpen] = useState<string | null>(null); // the one cell shown in full
+  return (
+    <>
+      <p className="eyebrow">Matrix</p>
+      <h1>Stage by <strong>region</strong></h1>
+      <p className="lede">Where each initiative sits today. Open one to see its details.</p>
+      <div className="tablewrap"><table className="ls">
+        <thead><tr><th>Stage</th>{REGIONS.map((r) => <th key={r}>{r}</th>)}</tr></thead>
+        <tbody>
+          {STAGES.map((s) => (
+            <tr key={s}>
+              <td><div className="fam"><span className={`dot ${s.toLowerCase()}`} /> {s}</div><div className="meta">{items.filter((i) => i.stage === s).length} initiatives</div></td>
+              {REGIONS.map((r) => {
+                const list = items.filter((i) => i.stage === s && i.region === r), key = `${s}|${r}`, shown = open === key ? list : list.slice(0, 6);
+                return (
+                  <td key={r}>
+                    <div className="cellcount">{list.length}</div>
+                    {shown.map((i) => <button className="chip" key={i.id} onClick={() => onOpen(i.id)}>{i.title}</button>)}
+                    {list.length > shown.length && <button className="more" onClick={() => setOpen(key)}>Show {list.length - shown.length} more</button>}
+                  </td>
+                );
+              })}
+            </tr>
+          ))}
+        </tbody>
+      </table></div>
+    </>
+  );
+}
+
+function Digest({ data, items }: { data: TrackerData; items: Initiative[] }) {
+  const text = useMemo(() => digestText(data, items), [data, items]);
+  const [copied, setCopied] = useState(false);
+  const copy = async () => { await navigator.clipboard.writeText(text); setCopied(true); setTimeout(() => setCopied(false), 2000); };
+  const download = () => {
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(new Blob(["﻿" + toCsv(items)], { type: "text/csv" })); // BOM so Excel reads accents
+    a.download = `ai-initiatives-${new Date().toISOString().slice(0, 10)}.csv`;
+    a.click(); URL.revokeObjectURL(a.href);
+  };
+  return (
+    <>
+      <p className="eyebrow">Digest</p>
+      <h1>What&apos;s new and <strong>waiting</strong></h1>
+      <div className="chips">
+        <button onClick={copy}>{copied ? "Copied" : "Copy digest"}</button>
+        <button onClick={download}>Download board as CSV</button>
+      </div>
+      <pre className="digest">{text}</pre>
+    </>
+  );
+}
+
+function Landscape({ items, onOpen }: { items: Initiative[]; onOpen: (id: string) => void }) {
+  const [crossOnly, setCrossOnly] = useState(false);
+  const regions = REGIONS.filter((r) => items.some((i) => i.region === r));
+  const fams = [...new Set(items.map((i) => i.family || "No family yet"))].sort();
+  const rows = fams.map((f) => ({ f, list: items.filter((i) => (i.family || "No family yet") === f) }))
+    .filter((r) => !crossOnly || new Set(r.list.map((i) => i.region)).size > 1)
+    .sort((a, b) => b.list.length - a.list.length);
+  return (
+    <>
+      <p className="eyebrow">Landscape</p>
+      <h1>Where the <strong>work is</strong></h1>
+      <p className="lede">Idea families down the side, regions across the top. Families with work in several regions are the best places to share or reuse.</p>
+      <div className="chips"><button aria-pressed={crossOnly} onClick={() => setCrossOnly(!crossOnly)}>Only families in more than one region</button></div>
+      <div className="tablewrap"><table className="ls">
+        <thead><tr><th>Idea family</th>{regions.map((r) => <th key={r}>{r}</th>)}</tr></thead>
+        <tbody>
+          {rows.map(({ f, list }) => (
+            <tr key={f}>
+              <td><div className="fam">{f}</div><div className="meta">{list.length} initiatives</div></td>
+              {regions.map((r) => (
+                <td key={r}>{list.filter((i) => i.region === r).map((i) => (
+                  <button className="chip" key={i.id} onClick={() => onOpen(i.id)}><span className={`dot ${i.stage.toLowerCase()}`} /> {i.title}</button>
+                ))}</td>
+              ))}
+            </tr>
+          ))}
+        </tbody>
+      </table></div>
+    </>
+  );
+}
+
+function Review({ data, pending, items, post, onOpen }: { data: TrackerData; pending: RequestItem[]; items: Initiative[]; post: (u: string, b: unknown, m?: string) => Promise<void>; onOpen: (id: string) => void }) {
+  const [tab, setTab] = useState<"todo" | "done">("todo");
+  const decided = data.requests.filter((r) => data.decisions[r.id]);
+  const list = tab === "todo" ? pending : decided;
+  return (
+    <>
+      <p className="eyebrow">Review queue</p>
+      <h1>Requests to <strong>review</strong></h1>
+      <p className="lede">Requests sent through the request form, newest first. Approving one puts it on the board as an idea with an owner and an effort level.</p>
+      {data.requestsSource === "none" && <p className="banner">No requests are being stored yet. Add DATABASE_URL and run npm run db:setup so the site's request form can save requests.</p>}
+      {data.storeError && <p className="banner">Saved decisions couldn&apos;t be loaded, so every request looks pending and saving is off to avoid overwriting past decisions. Refresh to try again.</p>}
+      {!data.storeReady && !data.storeError && data.requestsSource !== "none" && <p className="banner">Saving isn&apos;t set up yet, so decisions can&apos;t be recorded. Add a Postgres database in Vercel to turn this on.</p>}
+      <div className="chips">
+        <button aria-pressed={tab === "todo"} onClick={() => setTab("todo")}>To decide ({pending.length})</button>
+        <button aria-pressed={tab === "done"} onClick={() => setTab("done")}>Decided ({decided.length})</button>
+      </div>
+      {list.length ? list.map((r) => <ReqCard key={r.id} r={r} data={data} items={items} post={post} onOpen={onOpen} />)
+        : <p className="empty">{tab === "todo" ? "All caught up." : "Nothing decided yet."}</p>}
+    </>
+  );
+}
+
+function ReqCard({ r, data, items, post, onOpen }: { r: RequestItem; data: TrackerData; items: Initiative[]; post: (u: string, b: unknown, m?: string) => Promise<void>; onOpen: (id: string) => void }) {
+  const dec = data.decisions[r.id];
+  const [owner, setOwner] = useState(""), [effort, setEffort] = useState<Rating | "">(""), [note, setNote] = useState("");
+  const [busy, setBusy] = useState(false), [err, setErr] = useState("");
+  const days = daysWaiting(r), dups = useMemo(() => similar(r, items, 3), [r, items]);
+  const act = async (status: string) => {
+    setBusy(true); setErr("");
+    try { await post("/api/decisions", { requestId: r.id, status, owner, effort, note }); } catch (e) { setErr((e as Error).message); }
+    setBusy(false);
+  };
+  const undo = async () => { setBusy(true); try { await post(`/api/decisions?id=${encodeURIComponent(r.id)}`, null, "DELETE"); } catch (e) { setErr((e as Error).message); } setBusy(false); };
+  return (
+    <article className="req">
+      <div className="req-top">
+        <h3>{r.title}</h3>
+        {!dec && days !== null && <span className={`wait ${days >= 7 ? "late" : days >= 4 ? "warn" : ""}`}>{days === 0 ? "Arrived today" : `${days} day${days === 1 ? "" : "s"} waiting`}</span>}
+        <span className={`reg ${regClass(r.region)}`}>{r.region}</span>
+      </div>
+      <p className="meta">{r.team}{r.name ? ` · ${r.name}` : ""}{r.neededBy ? ` · needed by ${r.neededBy}` : ""}</p>
+      <p>{r.body}</p>
+      <p className="meta">
+        {[r.hours && `Saves ${r.hours.toLowerCase()} a month`, r.reach, r.country, r.sensitive === "Yes" && "Uses personal or health data"].filter(Boolean).join(" · ")}
+        {r.fileName && <> · <a href={`/api/requests/${r.id}/file`}>{r.fileName}</a></>}
+      </p>
+      {dups.length > 0 && (
+        <div className="note">Similar work: {dups.map((d, k) => <span key={d.item.id}>{k > 0 && ", "}<button className="more" onClick={() => onOpen(d.item.id)}>{d.item.title}</button></span>)}</div>
+      )}
+      {dec ? (
+        <div className="decide">
+          <span><strong>{dec.status === "approved" ? `Approved, owner ${dec.owner}` : dec.status === "rejected" ? "Rejected" : "On hold"}</strong>{dec.note ? ` · ${dec.note}` : ""}</span>
+          <button className="btn" onClick={undo} disabled={busy || !data.storeReady}>Undo</button>
+        </div>
+      ) : (
+        <div className="decide">
+          <label className="lab">Owner<input className="input" value={owner} onChange={(e) => setOwner(e.target.value)} placeholder="Who will own it" /></label>
+          <div className="lab">Effort<div className="seg" role="group" aria-label="Effort">{RATINGS.map((x) => <button key={x} aria-pressed={effort === x} onClick={() => setEffort(x)}>{x}</button>)}</div></div>
+          <label className="lab" style={{ flex: "1 1 200px" }}>Note<input className="input" value={note} onChange={(e) => setNote(e.target.value)} placeholder="Reason, or why it's on hold" /></label>
+          <button className="btn primary" disabled={busy || !data.storeReady || !owner.trim() || !effort} onClick={() => act("approved")}>Approve</button>
+          <button className="btn" disabled={busy || !data.storeReady} onClick={() => act("rejected")}>Reject</button>
+          <button className="btn" disabled={busy || !data.storeReady} onClick={() => act("hold")}>Hold</button>
+          {(!owner.trim() || !effort) && <span className="note">Add an owner and effort to approve.</span>}
+          {err && <span className="err" role="status">{err}</span>}
+        </div>
+      )}
+    </article>
+  );
+}
+
+function Drawer({ item, data, items, onClose, onOpen, post }: { item: Initiative; data: TrackerData; items: Initiative[]; onClose: () => void; onOpen: (id: string) => void; post: (u: string, b: unknown) => Promise<void> }) {
+  const [err, setErr] = useState("");
+  useEffect(() => { const k = (e: KeyboardEvent) => { if (e.key === "Escape") onClose(); }; window.addEventListener("keydown", k); return () => window.removeEventListener("keydown", k); }, [onClose]);
+  // Clicking the selected option again resets it to the Brain's value.
+  const toggle = (field: "stage" | "impact" | "effort", value: string) =>
+    edit(item[field] === value ? { clear: [field] } : { [field]: value });
+  const edit = async (patch: Record<string, unknown>) => { setErr(""); try { await post("/api/edits", { initiativeId: item.id, ...patch }); } catch (e) { setErr((e as Error).message); } };
+  const related = useMemo(() => similar(item, items.filter((i) => i.id !== item.id), 5), [item, items]);
+  const sameFamily = item.family ? items.filter((i) => i.family === item.family && i.id !== item.id).slice(0, 6) : [];
+  const links = item.sources.map((s) => data.sources[s]).filter((s) => s && /^https:\/\//.test(s.url));
+  return (
+    <>
+      <div className="overlay" onClick={onClose} />
+      <aside className="drawer" role="dialog" aria-modal="true" aria-label={item.title}>
+        <div className="drawer-head"><span className="eyebrow">{item.stage} · {item.id}</span><button className="close" onClick={onClose}>Close</button></div>
+        <h2>{item.title}</h2>
+        <div className="tags"><span className={`reg ${regClass(item.region)}`}>{item.region}</span>{item.family && <span className="tag">{item.family}</span>}{item.aiType && <span className="tag">{item.aiType}</span>}</div>
+        <p>{item.description}</p>
+        <dl className="kv">
+          <dt>Team</dt><dd>{item.team}</dd>
+          <dt>Owner</dt><dd>{item.owner || "No owner yet"}</dd>
+          {item.country && <><dt>Country</dt><dd>{item.country}</dd></>}
+          {item.scoping && <><dt>Scoping</dt><dd>{item.scoping}</dd></>}
+          {item.programType && <><dt>Program or internal</dt><dd>{item.programType}</dd></>}
+        </dl>
+        <div className="lab">Stage</div>
+        <div className="seg" role="group" aria-label="Stage">{STAGES.map((s) => <button key={s} aria-pressed={item.stage === s} disabled={!data.storeReady} onClick={() => toggle("stage", s)}>{s}</button>)}</div>
+        <div className="rate">
+          <div><div className="lab">Impact</div><div className="seg" role="group" aria-label="Impact">{RATINGS.map((x) => <button key={x} aria-pressed={item.impact === x} disabled={!data.storeReady} onClick={() => toggle("impact", x)}>{x}</button>)}</div></div>
+          <div><div className="lab">Effort</div><div className="seg" role="group" aria-label="Effort">{RATINGS.map((x) => <button key={x} aria-pressed={item.effort === x} disabled={!data.storeReady} onClick={() => toggle("effort", x)}>{x}</button>)}</div></div>
+        </div>
+        {!data.storeReady && !data.storeError && <p className="note">Editing turns on once a database is connected.</p>}
+        {data.storeReady && <p className="note">Click the selected option again to go back to the AI Team Brain&apos;s value.</p>}
+        {err && <p className="err" role="status">{err}</p>}
+        {links.length > 0 && <><h2 className="sub">Sources</h2>{links.map((s) => <a key={s.url} className="rel" href={s.url} target="_blank" rel="noopener noreferrer">{s.title}</a>)}</>}
+        {related.length > 0 && <><h2 className="sub">Similar work</h2>{related.map((r) => <button key={r.item.id} className="rel" onClick={() => onOpen(r.item.id)}>{r.item.title} <span className="meta">· {r.item.region}, {r.item.stage.toLowerCase()}</span></button>)}</>}
+        {sameFamily.length > 0 && <><h2 className="sub">Also in {item.family}</h2>{sameFamily.map((r) => <button key={r.id} className="rel" onClick={() => onOpen(r.id)}>{r.title} <span className="meta">· {r.region}</span></button>)}</>}
+      </aside>
+    </>
+  );
+}
