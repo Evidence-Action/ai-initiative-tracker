@@ -1,25 +1,34 @@
 # AI Initiative Tracker (website)
 
-The Evidence Action AI team's tracker.
+The Evidence Action AI team's tracker. People send AI project requests through a form; the AI team reviews requests and browses current projects.
 
-## What's in this version
+## Features
 
-| Area | Status |
-|---|---|
-| Overview: needs attention and stage counts | Done |
-| Initiatives board with search, region and idea family filters | Done |
-| Landscape: idea families by region | Done |
-| Details panel: description, team, owner, sources, similar work, same family | Done |
-| Review queue of requests sent through the site's own form, with days waiting, similar work, and approve (needs owner and effort), reject, hold, undo | Done, needs a database |
-| Changing stage, impact and effort | Done, needs a database |
-| Live sync of the AI Team Brain sheet (10-minute cache), falling back to a saved copy | Done, needs a service account |
-| Pages | `/` is the request form and "Your requests" (everyone who signs in). `/team` is the AI team's view of all requests and initiatives; only emails in `TEAM_EMAILS` can open it or decide requests. Requests are stored in Postgres (`requests` and `request_files` tables), created by `npm run db:setup`. A request can carry one example file (PDF or .docx, up to 4 MB) kept in the database; only the AI team and the sender can download it. To try the requester view locally, set `DEV_USER=someone@evidenceaction.org` |
-| Sign-in | Google sign-in limited to evidenceaction.org accounts; saves record the person's email. Keep Vercel Authentication on as well |
-| Not ported yet | Matrix view, idea map, Slack and Gmail pulls, Claude card drafting, pilot gate, check-ins, reuse kits, digest, backups |
+**Request page (`/`), for everyone who signs in**
+- A request form with dropdowns for team (with a typed "Other"), region, country, time saved, people reached and personal data.
+- One optional example file per request: PDF or .docx, up to 4 MB, checked by its contents.
+- "Your requests": the person's own requests with a status (waiting, approved, on hold, not taken forward) and the AI team's note.
 
-Without any settings the site still runs: it shows the saved copy of the AI Team Brain (221 initiatives, as of December 7, 2026) and is read only.
+**Team page (`/team`), for the AI team only**
+- **Overview:** what needs attention and counts by stage.
+- **Initiatives:** a board by stage, with search and region, idea family and country filters.
+- **Matrix:** stage by region.
+- **Landscape:** idea families by region, with a filter for families running in more than one region.
+- **Review:** requests newest first, with days waiting, similar existing work, example file download, and approve (needs an owner and effort), reject, hold and undo.
+- **Digest:** a plain-text summary to copy, and a CSV download of the board.
+- **Details panel:** description, team, owner, country, scoping level, sources, similar work and the rest of the idea family. Stage, impact and effort can be changed, and clicking the selected option again goes back to the AI Team Brain's value.
+
+**Sign-in and roles**
+- Google sign-in limited to evidenceaction.org accounts. Decisions and edits record the person's email.
+- The AI team is a list of emails (`TEAM_EMAILS`). Everyone else can only use the request page, and only sees their own requests.
+
+**Data**
+- Current projects come from the AI Team Brain Google Sheet (cached for 10 minutes), including its Sources and Categories tabs. If the sheet can't be read, the site uses a saved copy (`data/brain.json`, 221 initiatives as of December 7, 2026).
+- Requests, decisions, edits and example files are stored in Postgres. Without a database the site is read only.
 
 ## Run it locally
+
+Needs Node 20 or newer.
 
 ```bash
 npm install
@@ -27,30 +36,40 @@ cp .env.example .env.local   # fill in what you have
 npm run dev                  # http://localhost:3000
 ```
 
-## Deploy to Vercel (Evidence Action team)
+Without any settings the site runs on the saved copy, as a stand-in user (`local@dev`) who counts as the AI team, with no sign-in.
 
-1. Accept Lakshmi's invite to the Evidence Action team on Vercel (it expires December 17, 2026).
-2. Put this folder in a GitHub repository, then in Vercel choose **Add New > Project**, pick the repository and keep the defaults (Next.js is detected automatically).
-3. **Protect it before adding data.** In Project > Settings > Deployment Protection, turn on Vercel Authentication for all deployments, so only signed-in team members can open the site.
-4. **Saving:** in Project > Storage, add a Postgres database (Neon from the Marketplace). Vercel adds `DATABASE_URL` for you. Create the tables once: put `DATABASE_URL` in `.env.local` (locally, or run `vercel env pull`) and run `npm run db:setup`.
-5. **Live sheets:** ask IT for a Google Cloud service account with read-only Sheets access, share the AI Team Brain with its email as Viewer, then add `GOOGLE_SERVICE_ACCOUNT_EMAIL`, `GOOGLE_PRIVATE_KEY` and `BRAIN_SHEET_ID` in Project > Settings > Environment Variables.
-6. **Sign-in:** in Google Cloud, create an OAuth client (Web application) with the redirect URI `https://<your-site>/api/auth/callback`, then add `GOOGLE_CLIENT_ID`, `GOOGLE_CLIENT_SECRET` and `AUTH_SECRET` (any long random string) as environment variables. The AI Team Brain sheet is in a shared drive, so add the service account to that drive (or the file) as Viewer.
-7. Redeploy. The header shows "AI Team Brain: live" and "Changes are shared with the team" when both are working.
+| To get | Set in `.env.local` |
+|---|---|
+| Google sign-in | `GOOGLE_CLIENT_ID`, `GOOGLE_CLIENT_SECRET`, `AUTH_SECRET` (any long random string). In Google Cloud, create a Web application OAuth client with the redirect URI `<site>/api/auth/callback`, for example `http://localhost:3000/api/auth/callback`. |
+| The AI team | `TEAM_EMAILS`, comma separated. |
+| Live AI Team Brain | `GOOGLE_SERVICE_ACCOUNT_EMAIL`, `GOOGLE_PRIVATE_KEY`, `BRAIN_SHEET_ID`. Share the sheet with the service account as Viewer. If the sheet is in a shared drive, add the account to the drive. |
+| Saving to a database | `DATABASE_URL` (a Postgres connection string, for example from Neon), then run `npm run db:setup` once. It creates the `requests`, `request_files`, `decisions` and `edits` tables and is safe to run again. |
+
+For local testing only:
+- `LOCAL_STORE=1` saves requests, decisions and files to `data/local-state.json` and `data/uploads` instead of a database. It switches itself off in production.
+- `DEMO_DATA=1` shows four made-up requests in Review while there are no real ones.
+- `DEV_USER=someone@evidenceaction.org` pretends to be that person when sign-in isn't set up, so you can try the request page as a requester.
+
+In production, the site shows a "sign-in isn't set up" page until the sign-in settings are added.
+
+## Tests
+
+```bash
+npm test
+```
+
+Needs Node 22.18 or newer.
 
 ## How it's built
 
-- `app/page.tsx`: server page; loads everything through `lib/data.ts` on each request.
-- `lib/data.ts`: brain sheet (live, or `data/brain.json`), and saved requests, decisions and edits (in the database).
+- `app/page.tsx` and `components/RequestPage.tsx`: the request page.
+- `app/team/page.tsx` and `components/Tracker.tsx`: the AI team page.
+- `lib/data.ts`: loads the Brain (live or saved copy), requests, decisions and edits.
 - `lib/sheets.ts`: reads Google Sheets with a service account, using only Node's crypto.
-- `lib/parse.ts`: the same sheet parsers the artifact used, so request ids match (`REQ-…`).
-- `lib/store.ts`: Postgres tables `decisions` and `edits`.
-- `app/api/decisions`, `app/api/edits`: write endpoints, same-origin only, validated, off until `DATABASE_URL` is set.
-- `components/Tracker.tsx`: the interface (Overview, Initiatives, Landscape, Review, details panel).
-
-## Moving data from the artifact
-
-Review decisions made in the artifact live in its own database. Use the artifact's Backup panel to download the JSON, then import the `requests` entries into the `decisions` table (a small import script is the next step on the list).
-
-## Costs
-
-Vercel Pro is $20 a month per member who deploys (the free Hobby plan is for non-commercial use only). Neon's free tier (about 0.5 GB) is plenty for this tracker to start.
+- `lib/parse.ts`: parsers for the Brain, Sources and Categories tabs.
+- `lib/store.ts`: Postgres access, plus the local file store for development.
+- `lib/auth.ts`, `lib/roles.ts`, `lib/guard.ts`: sign-in, the team list and checks on write requests.
+- `lib/requestForm.ts`, `lib/upload.ts`: request validation and file checks.
+- `app/api/requests`, `app/api/decisions`, `app/api/edits`: write endpoints. They accept same-origin requests from signed-in users only. Decisions and edits are for the AI team only.
+- `app/api/requests/[id]/file`: example file download for the AI team and the sender.
+- `app/api/auth/*`: Google sign-in and sign-out.
