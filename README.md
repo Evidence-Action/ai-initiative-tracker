@@ -26,32 +26,6 @@ The Evidence Action AI team's tracker. People send AI project requests through a
 - Current projects come from the AI Team Brain Google Sheet (cached for 10 minutes), including its Sources and Categories tabs. If the sheet can't be read, the site uses a saved copy (`data/brain.json`, 221 initiatives as of December 7, 2026).
 - Requests, decisions, edits and example files are stored in Postgres. Without a database the site is read only.
 
-## Run it locally
-
-Needs Node 20 or newer.
-
-```bash
-npm install
-cp .env.example .env.local   # fill in what you have
-npm run dev                  # http://localhost:3000
-```
-
-Without any settings the site runs on the saved copy, as a stand-in user (`local@dev`) who counts as the AI team, with no sign-in.
-
-| To get | Set in `.env.local` |
-|---|---|
-| Google sign-in | `GOOGLE_CLIENT_ID`, `GOOGLE_CLIENT_SECRET`, `AUTH_SECRET` (any long random string). In Google Cloud, create a Web application OAuth client with the redirect URI `<site>/api/auth/callback`, for example `http://localhost:3000/api/auth/callback`. |
-| The AI team | `TEAM_EMAILS`, comma separated. |
-| Live AI Team Brain | `GOOGLE_SERVICE_ACCOUNT_EMAIL`, `GOOGLE_PRIVATE_KEY`, `BRAIN_SHEET_ID`. Share the sheet with the service account as Viewer. If the sheet is in a shared drive, add the account to the drive. |
-| Saving to a database | `DATABASE_URL` (a Postgres connection string, for example from Neon), then run `npm run db:setup` once. It creates the `requests`, `request_files`, `decisions` and `edits` tables and is safe to run again. |
-
-For local testing only:
-- `LOCAL_STORE=1` saves requests, decisions and files to `data/local-state.json` and `data/uploads` instead of a database. It switches itself off in production.
-- `DEMO_DATA=1` shows four made-up requests in Review while there are no real ones.
-- `DEV_USER=someone@evidenceaction.org` pretends to be that person when sign-in isn't set up, so you can try the request page as a requester.
-
-In production, the site shows a "sign-in isn't set up" page until the sign-in settings are added.
-
 ## Tests
 
 ```bash
